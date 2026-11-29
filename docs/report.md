@@ -1,30 +1,30 @@
 # Solana Ecosystem Report
 
-_Generated 2026-11-29T12:40:15Z from live public sources. No API keys, no third-party packages._
+_Generated 2026-11-29T14:10:54Z from live public sources. No API keys, no third-party packages._
 
 | | |
 |---|---|
-| Snapshot | `2026-11-29T12:40:15Z` |
+| Snapshot | `2026-11-29T14:10:54Z` |
 | Sources healthy | 8 of 8 |
-| Collection time | 9.2s |
-| Snapshots in history | 714 |
+| Collection time | 7.72s |
+| Snapshots in history | 715 |
 | Anomalies flagged | 3 (1 critical) |
 
 ## At a glance
 
-- The network is processing **1,252 non-vote TPS** (1,252 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.213s**.
+- The network is processing **1,602 non-vote TPS** (1,602 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.214s**.
 - **652 active validators** (18 delinquent, holding 0.032% of stake). It takes **18 validators** to control a third of stake — the liveness-halting threshold.
-- **SOL at $70.32** (-0.74% over 24h), market cap $41.67B.
-- **DeFi TVL $4.52B** (-1.73% 7d, -15.49% 30d), against $12.63B of stablecoins settled on Solana.
-- **$857.92M of DEX volume in 24h** across 147 protocols, generating $5.51M in fees.
+- **SOL at $71.6** (+1.87% over 24h), market cap $42.43B.
+- **DeFi TVL $4.54B** (-1.15% 7d, -14.99% 30d), against $12.63B of stablecoins settled on Solana.
+- **$817.14M of DEX volume in 24h** across 147 protocols, generating $5.49M in fees.
 
 ## Anomalies
 
 | Severity | Metric | Observed | Expected | What it means |
 |---|---|---|---|---|
-| 🔴 critical | Stablecoin supply | 12629785187.16 | $15,761,749,225 +/- $619,590,616 (median of last 713) | Stablecoin supply is $12,629,785,187, 5.1 robust standard deviations below its recent median of $15,761,749,225 (-19.9%). |
-| 🟠 warning | SOL price | 70.32 | $103 +/- $9 (median of last 706) | SOL price is $70, 3.8 robust standard deviations below its recent median of $103 (-31.8%). |
-| 🟠 warning | DeFi TVL | 4515669050 | $5,886,775,734 +/- $391,843,380 (median of last 712) | DeFi TVL is $4,515,669,050, 3.5 robust standard deviations below its recent median of $5,886,775,734 (-23.3%). |
+| 🔴 critical | Stablecoin supply | 12630238330.72 | $15,757,591,175 +/- $618,660,048 (median of last 714) | Stablecoin supply is $12,630,238,331, 5.1 robust standard deviations below its recent median of $15,757,591,175 (-19.8%). |
+| 🟠 warning | SOL price | 71.6 | $103 +/- $9 (median of last 707) | SOL price is $72, 3.6 robust standard deviations below its recent median of $103 (-30.6%). |
+| 🟠 warning | DeFi TVL | 4542376946 | $5,886,444,113 +/- $391,766,222 (median of last 713) | DeFi TVL is $4,542,376,946, 3.4 robust standard deviations below its recent median of $5,886,444,113 (-22.8%). |
 
 ## Network performance
 
@@ -32,16 +32,16 @@ _Generated 2026-11-29T12:40:15Z from live public sources. No API keys, no third-
 |---|---|
 | RPC health | ok |
 | Validator client version | 4.4.2 |
-| Current epoch | 1100 (37.40% complete) |
-| Slot | 161,547 of 432,000 in epoch |
-| Absolute slot | 475,361,547 |
-| Block height | 453,373,874 |
-| Lifetime transactions | 568,871,246,705 |
-| TPS (now / mean / peak) | 1,308 / 1,252 / 1,720 |
-| True TPS, non-vote (now / mean) | 1,308 / 1,252 |
-| Slot time (mean / worst) | 0.213s / 0.221s |
+| Current epoch | 1100 (43.28% complete) |
+| Slot | 186,972 of 432,000 in epoch |
+| Absolute slot | 475,386,972 |
+| Block height | 453,399,295 |
+| Lifetime transactions | 568,879,416,177 |
+| TPS (now / mean / peak) | 1,607 / 1,602 / 3,789 |
+| True TPS, non-vote (now / mean) | 1,607 / 1,602 |
+| Slot time (mean / worst) | 0.214s / 0.221s |
 
-Epoch 1100 has **270,453 slots remaining**, about **16h 0m** at the current slot time.
+Epoch 1100 has **245,028 slots remaining**, about **14h 33m** at the current slot time.
 
 ## Validator set
 
@@ -89,27 +89,27 @@ Epoch 1100 has **270,453 slots remaining**, about **16h 0m** at the current slot
 
 | Metric | Value | Change |
 |---|---|---|
-| SOL price | $70.32 | -0.74% 24h ↓ |
-| Market cap | $41.67B | |
-| Spot volume 24h | $1.50B | |
-| DeFi TVL | $4.52B | -2.08% 1d / -1.73% 7d / -15.49% 30d |
+| SOL price | $71.6 | +1.87% 24h ↑ |
+| Market cap | $42.43B | |
+| Spot volume 24h | $1.68B | |
+| DeFi TVL | $4.54B | -1.50% 1d / -1.15% 7d / -14.99% 30d |
 | TVL 90-day peak | $6.59B | |
 | Stablecoin supply (USD peg) | $12.63B | |
 | Stablecoin supply (all pegs) | $12.71B | |
-| DEX volume 24h | $857.92M | -16.83% 1d |
-| DEX volume 7d / 30d | $8.39B / $44.65B | |
-| Fees + app revenue 24h | $5.51M | -4.54% 1d |
-| Circulating supply | 592,485,509 SOL (92.81% of total) |
+| DEX volume 24h | $817.14M | -20.78% 1d |
+| DEX volume 7d / 30d | $8.45B / $44.70B | |
+| Fees + app revenue 24h | $5.49M | -5.03% 1d |
+| Circulating supply | 592,485,486 SOL (92.81% of total) |
 
 ### DEX volume by protocol (24h)
 
 | Protocol | Volume 24h | Share of chain |
 |---|---|---|
-| PumpSwap | $192.06M | 22.39% |
-| Orca DEX | $102.98M | 12.00% |
-| pump.fun | $85.45M | 9.96% |
-| Raydium AMM | $81.05M | 9.45% |
-| BisonFi | $66.24M | 7.72% |
+| PumpSwap | $192.06M | 23.50% |
+| Orca DEX | $111.02M | 13.59% |
+| pump.fun | $85.45M | 10.46% |
+| Raydium AMM | $81.05M | 9.92% |
+| BisonFi | $66.24M | 8.11% |
 
 ## Protocol roadmap
 
@@ -141,13 +141,13 @@ Read from the source of record rather than a hand-kept list, so it stays correct
 
 ## Trend since first snapshot
 
-| Metric | 2026-08-28T06:17:33Z | 2026-11-29T12:40:15Z | Change |
+| Metric | 2026-08-28T06:17:33Z | 2026-11-29T14:10:54Z | Change |
 |---|---|---|---|
-| SOL price | $107 | $70 | -34.55% |
-| DeFi TVL | $5.94B | $4.52B | -24.04% |
-| Stablecoin supply | $15.97B | $12.63B | -20.94% |
-| DEX volume 24h | $3.63B | $857.92M | -76.38% |
-| Mean TPS | 3,288 | 1,252 | -61.92% |
+| SOL price | $107 | $72 | -33.36% |
+| DeFi TVL | $5.94B | $4.54B | -23.59% |
+| Stablecoin supply | $15.97B | $12.63B | -20.93% |
+| DEX volume 24h | $3.63B | $817.14M | -77.50% |
+| Mean TPS | 3,288 | 1,602 | -51.27% |
 | Active validators | 689 | 652 | -5.37% |
 | Nakamoto coefficient | 18 | 18 | +0.00% |
 
