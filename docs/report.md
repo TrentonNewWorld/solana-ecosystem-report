@@ -1,30 +1,30 @@
 # Solana Ecosystem Report
 
-_Generated 2026-11-29T14:10:54Z from live public sources. No API keys, no third-party packages._
+_Generated 2026-11-29T22:16:30Z from live public sources. No API keys, no third-party packages._
 
 | | |
 |---|---|
-| Snapshot | `2026-11-29T14:10:54Z` |
+| Snapshot | `2026-11-29T22:16:30Z` |
 | Sources healthy | 8 of 8 |
-| Collection time | 7.72s |
-| Snapshots in history | 715 |
+| Collection time | 8.85s |
+| Snapshots in history | 716 |
 | Anomalies flagged | 3 (1 critical) |
 
 ## At a glance
 
-- The network is processing **1,602 non-vote TPS** (1,602 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.214s**.
+- The network is processing **1,919 non-vote TPS** (1,919 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.214s**.
 - **652 active validators** (18 delinquent, holding 0.032% of stake). It takes **18 validators** to control a third of stake — the liveness-halting threshold.
-- **SOL at $71.6** (+1.87% over 24h), market cap $42.43B.
-- **DeFi TVL $4.54B** (-1.15% 7d, -14.99% 30d), against $12.63B of stablecoins settled on Solana.
-- **$817.14M of DEX volume in 24h** across 147 protocols, generating $5.49M in fees.
+- **SOL at $70.44** (+0.23% over 24h), market cap $41.74B.
+- **DeFi TVL $4.60B** (+0.04% 7d, -13.97% 30d), against $12.55B of stablecoins settled on Solana.
+- **$806.62M of DEX volume in 24h** across 147 protocols, generating $5.48M in fees.
 
 ## Anomalies
 
 | Severity | Metric | Observed | Expected | What it means |
 |---|---|---|---|---|
-| 🔴 critical | Stablecoin supply | 12630238330.72 | $15,757,591,175 +/- $618,660,048 (median of last 714) | Stablecoin supply is $12,630,238,331, 5.1 robust standard deviations below its recent median of $15,757,591,175 (-19.8%). |
-| 🟠 warning | SOL price | 71.6 | $103 +/- $9 (median of last 707) | SOL price is $72, 3.6 robust standard deviations below its recent median of $103 (-30.6%). |
-| 🟠 warning | DeFi TVL | 4542376946 | $5,886,444,113 +/- $391,766,222 (median of last 713) | DeFi TVL is $4,542,376,946, 3.4 robust standard deviations below its recent median of $5,886,444,113 (-22.8%). |
+| 🔴 critical | Stablecoin supply | 12546743506.36 | $15,753,433,125 +/- $625,130,890 (median of last 715) | Stablecoin supply is $12,546,743,506, 5.1 robust standard deviations below its recent median of $15,753,433,125 (-20.4%). |
+| 🟠 warning | SOL price | 70.44 | $103 +/- $9 (median of last 708) | SOL price is $70, 3.7 robust standard deviations below its recent median of $103 (-31.7%). |
+| 🟠 warning | DeFi TVL | 4596931257 | $5,886,124,694 +/- $393,733,011 (median of last 714) | DeFi TVL is $4,596,931,257, 3.3 robust standard deviations below its recent median of $5,886,124,694 (-21.9%). |
 
 ## Network performance
 
@@ -32,16 +32,16 @@ _Generated 2026-11-29T14:10:54Z from live public sources. No API keys, no third-
 |---|---|
 | RPC health | ok |
 | Validator client version | 4.4.2 |
-| Current epoch | 1100 (43.28% complete) |
-| Slot | 186,972 of 432,000 in epoch |
-| Absolute slot | 475,386,972 |
-| Block height | 453,399,295 |
-| Lifetime transactions | 568,879,416,177 |
-| TPS (now / mean / peak) | 1,607 / 1,602 / 3,789 |
-| True TPS, non-vote (now / mean) | 1,607 / 1,602 |
+| Current epoch | 1100 (74.78% complete) |
+| Slot | 323,070 of 432,000 in epoch |
+| Absolute slot | 475,523,070 |
+| Block height | 453,535,357 |
+| Lifetime transactions | 568,932,058,160 |
+| TPS (now / mean / peak) | 1,556 / 1,919 / 2,583 |
+| True TPS, non-vote (now / mean) | 1,556 / 1,919 |
 | Slot time (mean / worst) | 0.214s / 0.221s |
 
-Epoch 1100 has **245,028 slots remaining**, about **14h 33m** at the current slot time.
+Epoch 1100 has **108,930 slots remaining**, about **6h 28m** at the current slot time.
 
 ## Validator set
 
@@ -52,7 +52,7 @@ Epoch 1100 has **245,028 slots remaining**, about **14h 33m** at the current slo
 | Delinquent stake | 134,306 SOL (0.032%) |
 | Nakamoto coefficient | 18 |
 | Top 1 / top 10 stake share | 3.97% / 24.92% |
-| Commission (mean / median) | 13.04% / 5.0% |
+| Commission (mean / median) | 13.19% / 5.0% |
 | Zero-commission validators | 216 |
 
 ### Top validators by stake
@@ -89,27 +89,27 @@ Epoch 1100 has **245,028 slots remaining**, about **14h 33m** at the current slo
 
 | Metric | Value | Change |
 |---|---|---|
-| SOL price | $71.6 | +1.87% 24h ↑ |
-| Market cap | $42.43B | |
-| Spot volume 24h | $1.68B | |
-| DeFi TVL | $4.54B | -1.50% 1d / -1.15% 7d / -14.99% 30d |
+| SOL price | $70.44 | +0.23% 24h ↑ |
+| Market cap | $41.74B | |
+| Spot volume 24h | $2.10B | |
+| DeFi TVL | $4.60B | -0.32% 1d / +0.04% 7d / -13.97% 30d |
 | TVL 90-day peak | $6.59B | |
-| Stablecoin supply (USD peg) | $12.63B | |
-| Stablecoin supply (all pegs) | $12.71B | |
-| DEX volume 24h | $817.14M | -20.78% 1d |
-| DEX volume 7d / 30d | $8.45B / $44.70B | |
-| Fees + app revenue 24h | $5.49M | -5.03% 1d |
-| Circulating supply | 592,485,486 SOL (92.81% of total) |
+| Stablecoin supply (USD peg) | $12.55B | |
+| Stablecoin supply (all pegs) | $12.63B | |
+| DEX volume 24h | $806.62M | -21.75% 1d |
+| DEX volume 7d / 30d | $8.46B / $44.71B | |
+| Fees + app revenue 24h | $5.48M | -5.08% 1d |
+| Circulating supply | 592,485,342 SOL (92.81% of total) |
 
 ### DEX volume by protocol (24h)
 
 | Protocol | Volume 24h | Share of chain |
 |---|---|---|
-| PumpSwap | $192.06M | 23.50% |
-| Orca DEX | $111.02M | 13.59% |
-| pump.fun | $85.45M | 10.46% |
-| Raydium AMM | $81.05M | 9.92% |
-| BisonFi | $66.24M | 8.11% |
+| PumpSwap | $192.06M | 23.81% |
+| Orca DEX | $137.34M | 17.03% |
+| Raydium AMM | $88.07M | 10.92% |
+| pump.fun | $85.45M | 10.59% |
+| BisonFi | $66.24M | 8.21% |
 
 ## Protocol roadmap
 
@@ -141,13 +141,13 @@ Read from the source of record rather than a hand-kept list, so it stays correct
 
 ## Trend since first snapshot
 
-| Metric | 2026-08-28T06:17:33Z | 2026-11-29T14:10:54Z | Change |
+| Metric | 2026-08-28T06:17:33Z | 2026-11-29T22:16:30Z | Change |
 |---|---|---|---|
-| SOL price | $107 | $72 | -33.36% |
-| DeFi TVL | $5.94B | $4.54B | -23.59% |
-| Stablecoin supply | $15.97B | $12.63B | -20.93% |
-| DEX volume 24h | $3.63B | $817.14M | -77.50% |
-| Mean TPS | 3,288 | 1,602 | -51.27% |
+| SOL price | $107 | $70 | -34.44% |
+| DeFi TVL | $5.94B | $4.60B | -22.67% |
+| Stablecoin supply | $15.97B | $12.55B | -21.46% |
+| DEX volume 24h | $3.63B | $806.62M | -77.79% |
+| Mean TPS | 3,288 | 1,919 | -41.63% |
 | Active validators | 689 | 652 | -5.37% |
 | Nakamoto coefficient | 18 | 18 | +0.00% |
 
