@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T19:55:05Z",
+  "generated_at": "2026-12-04T23:52:47Z",
   "sources": {
     "solana_rpc": "https://api.mainnet-beta.solana.com",
     "coingecko": "https://api.coingecko.com/api/v3",
@@ -14,173 +14,173 @@
     "health": "ok",
     "epoch": {
       "epoch": 1105,
-      "absolute_slot": 477498737,
-      "block_height": 455509250,
-      "slot_index": 138737,
+      "absolute_slot": 477565091,
+      "block_height": 455575427,
+      "slot_index": 205091,
       "slots_in_epoch": 432000,
-      "progress_pct": 32.12,
-      "transaction_count": 569706904134,
-      "skipped_slots_lifetime": 21989487
+      "progress_pct": 47.47,
+      "transaction_count": 569750949645,
+      "skipped_slots_lifetime": 21989664
     },
     "performance": {
       "samples": 60,
       "window_minutes": 60.0,
-      "tps_current": 2401.6,
-      "tps_mean": 2431.1,
-      "tps_max": 3938.3,
-      "tps_min": 1717.3,
-      "true_tps_current": 2401.6,
-      "true_tps_mean": 2431.1,
-      "slot_time_mean_s": 0.215,
-      "slot_time_max_s": 0.224,
+      "tps_current": 3722.9,
+      "tps_mean": 3998.4,
+      "tps_max": 5204.3,
+      "tps_min": 2742.6,
+      "true_tps_current": 3722.9,
+      "true_tps_mean": 3998.4,
+      "slot_time_mean_s": 0.214,
+      "slot_time_max_s": 0.221,
       "tps_series": [
-        3212.8,
-        3110.8,
-        2946.8,
-        2452.1,
-        3334.2,
-        3938.3,
-        3576.9,
-        3538.7,
-        2919.9,
-        3125.8,
-        2533.9,
-        2764.1,
-        2571.1,
-        2669.1,
-        2535.4,
-        2762.8,
-        2453.0,
-        2714.8,
-        2671.8,
-        2700.7,
-        2572.7,
-        2664.5,
-        2573.8,
-        2239.0,
-        2175.8,
-        2296.4,
-        1913.7,
-        1871.9,
-        1764.8,
-        1918.5,
-        2187.3,
-        1969.6,
-        2043.6,
-        1717.3,
-        2110.4,
-        1811.8,
-        1900.5,
-        1970.1,
-        2102.6,
-        1954.0,
-        2472.2,
-        2140.2,
-        2130.6,
-        1853.0,
-        2068.7,
-        2093.9,
-        1932.6,
-        2453.1,
-        2695.1,
-        2525.6,
-        1820.1,
-        2286.6,
-        2043.1,
-        2396.4,
-        2166.9,
-        2893.1,
-        2607.3,
-        2318.1,
-        2278.0,
-        2401.6
+        3760.2,
+        3733.8,
+        4509.7,
+        4755.8,
+        4276.3,
+        4043.3,
+        3327.1,
+        3690.6,
+        4056.7,
+        4190.5,
+        4196.0,
+        4271.5,
+        4107.3,
+        4095.5,
+        3997.4,
+        4324.1,
+        3916.9,
+        3235.1,
+        3837.9,
+        4549.8,
+        4921.2,
+        4461.3,
+        4446.6,
+        4535.0,
+        4186.1,
+        4581.3,
+        4529.1,
+        4609.1,
+        4461.1,
+        4722.5,
+        4251.2,
+        4162.4,
+        4597.8,
+        4789.4,
+        4480.6,
+        3988.3,
+        3615.2,
+        3376.2,
+        3576.7,
+        3839.2,
+        3385.3,
+        3018.4,
+        2742.6,
+        3202.1,
+        3382.9,
+        3458.9,
+        3680.6,
+        5204.3,
+        4211.7,
+        3886.8,
+        3791.4,
+        3514.6,
+        3863.6,
+        4287.1,
+        3887.8,
+        3174.8,
+        3232.8,
+        3595.6,
+        3651.5,
+        3722.9
       ],
       "slot_time_series": [
+        0.214,
+        0.22,
+        0.212,
+        0.218,
+        0.217,
+        0.209,
+        0.221,
+        0.213,
+        0.214,
+        0.219,
+        0.213,
+        0.213,
+        0.216,
+        0.213,
+        0.218,
+        0.22,
+        0.213,
+        0.214,
+        0.209,
+        0.216,
+        0.21,
+        0.21,
+        0.216,
+        0.212,
         0.215,
         0.217,
-        0.215,
-        0.215,
+        0.216,
+        0.212,
+        0.218,
+        0.216,
+        0.22,
+        0.22,
+        0.217,
         0.214,
+        0.212,
         0.212,
         0.214,
         0.217,
-        0.217,
-        0.211,
-        0.213,
-        0.213,
-        0.214,
-        0.214,
-        0.22,
-        0.215,
-        0.215,
-        0.215,
-        0.217,
-        0.218,
-        0.219,
-        0.214,
-        0.211,
-        0.216,
-        0.214,
-        0.218,
-        0.22,
-        0.211,
-        0.211,
-        0.219,
-        0.213,
-        0.217,
-        0.217,
-        0.215,
-        0.213,
-        0.22,
-        0.217,
-        0.224,
-        0.216,
-        0.216,
-        0.217,
         0.212,
-        0.215,
-        0.214,
+        0.217,
+        0.213,
+        0.216,
         0.217,
         0.215,
-        0.215,
-        0.219,
-        0.216,
-        0.22,
-        0.215,
-        0.218,
         0.213,
         0.217,
-        0.217,
-        0.216,
-        0.218,
         0.211,
         0.212,
-        0.212
+        0.212,
+        0.217,
+        0.214,
+        0.219,
+        0.211,
+        0.215,
+        0.214,
+        0.214,
+        0.21,
+        0.213,
+        0.211,
+        0.214
       ]
     },
     "supply": {
-      "total_sol": 638710569.77,
-      "circulating_sol": 593002336.37,
-      "non_circulating_sol": 45708233.4,
+      "total_sol": 638710454.52,
+      "circulating_sol": 593002220.82,
+      "non_circulating_sol": 45708233.7,
       "circulating_pct": 92.84
     },
     "version": "4.4.2",
-    "latest_blockhash_slot": 477498737
+    "latest_blockhash_slot": 477565091
   },
   "validators": {
     "ok": true,
-    "active_count": 637,
-    "delinquent_count": 36,
+    "active_count": 639,
+    "delinquent_count": 34,
     "total_count": 673,
-    "delinquent_pct": 5.35,
-    "active_stake_sol": 419723640.36,
-    "delinquent_stake_sol": 657576.66,
-    "delinquent_stake_pct": 0.156,
+    "delinquent_pct": 5.05,
+    "active_stake_sol": 420103658.44,
+    "delinquent_stake_sol": 277558.58,
+    "delinquent_stake_pct": 0.066,
     "total_stake_sol": 420381217.02,
     "nakamoto_coefficient": 18,
     "top1_stake_pct": 3.93,
     "top10_stake_pct": 24.68,
-    "commission_mean": 13.09,
+    "commission_mean": 13.22,
     "commission_median": 5,
     "zero_commission_count": 210,
     "top_validators": [
@@ -190,7 +190,7 @@
         "stake_sol": 16534505.1,
         "stake_pct": 3.933,
         "commission": 0,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -198,7 +198,7 @@
         "stake_sol": 15961737.2,
         "stake_pct": 3.797,
         "commission": 7,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
@@ -206,7 +206,7 @@
         "stake_sol": 11618887.21,
         "stake_pct": 2.764,
         "commission": 0,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
@@ -214,7 +214,7 @@
         "stake_sol": 10148857.5,
         "stake_pct": 2.414,
         "commission": 0,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
@@ -222,7 +222,7 @@
         "stake_sol": 9955169.95,
         "stake_pct": 2.368,
         "commission": 10,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
@@ -230,7 +230,7 @@
         "stake_sol": 9122521.51,
         "stake_pct": 2.17,
         "commission": 7,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
@@ -238,7 +238,7 @@
         "stake_sol": 8883101.9,
         "stake_pct": 2.113,
         "commission": 5,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
@@ -246,7 +246,7 @@
         "stake_sol": 8082522.23,
         "stake_pct": 1.923,
         "commission": 7,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
@@ -254,7 +254,7 @@
         "stake_sol": 6950724.91,
         "stake_pct": 1.653,
         "commission": 0,
-        "last_vote": 477498765
+        "last_vote": 477565126
       },
       {
         "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
@@ -262,19 +262,19 @@
         "stake_sol": 6473753.79,
         "stake_pct": 1.54,
         "commission": 5,
-        "last_vote": 477498765
+        "last_vote": 477565126
       }
     ],
     "delinquent_validators": [
       {
-        "vote_pubkey": "AVD61fbwxDGuLGCanPWQPxRjdqYk3icssz5u7JH8kbta",
-        "stake_sol": 409141.48,
-        "last_vote": 477496503
-      },
-      {
         "vote_pubkey": "3r5ZXC1yFqMmk8VwDdUJbEdPmZ8KZvEkzd5ThEYRetTk",
         "stake_sol": 129226.52,
         "last_vote": 476394437
+      },
+      {
+        "vote_pubkey": "Node56Cr7y4Udym2vPt9DsRbWcBL29JivsGh2drpbKb",
+        "stake_sol": 83211.16,
+        "last_vote": 477545723
       },
       {
         "vote_pubkey": "sShosKd6uA5c1ZpVMxdsE6do13TLRWSMYsXbSMmNC77",
@@ -282,19 +282,9 @@
         "last_vote": 475199999
       },
       {
-        "vote_pubkey": "Gar9q7Ru2sKfVxFnR5xmV8GieJeUSTp7Uf3ixai9BQKS",
-        "stake_sol": 30084.42,
-        "last_vote": 477082431
-      },
-      {
         "vote_pubkey": "1234LB7uvDC23rdCQoK8C3jNwnovUNyeKxz8wC3dghJ5",
         "stake_sol": 24441.5,
         "last_vote": 475213698
-      },
-      {
-        "vote_pubkey": "9hHEiSDTz9LeA4B4N2tJp6SPchwWZbV1X7zWN8hYoMhb",
-        "stake_sol": 24003.34,
-        "last_vote": 477077995
       },
       {
         "vote_pubkey": "DqbRPQXbN8GDKWZkKiHnRjiSKPqE3rQaNgTPxdLGPDMK",
@@ -315,22 +305,32 @@
         "vote_pubkey": "F1wBgGku883aGGCQYMQFR4PmdJ7faej3qKSk8xGCycP7",
         "stake_sol": 490.77,
         "last_vote": 477001832
+      },
+      {
+        "vote_pubkey": "MJnfCZPZFDjKVMDSiNAug4gdeURDM1CpJQtFyL23NL9",
+        "stake_sol": 305.37,
+        "last_vote": 475793801
+      },
+      {
+        "vote_pubkey": "MicobSZgB9CZNvmnFSYbEtMjy7CUui5o6P3XoGTwZC5",
+        "stake_sol": 248.23,
+        "last_vote": 475735457
       }
     ]
   },
   "market": {
     "ok": true,
-    "price_usd": 62.53,
-    "market_cap_usd": 37077599289.98333,
-    "volume_24h_usd": 5924497088.674805,
-    "change_24h_pct": -6.35
+    "price_usd": 57.75,
+    "market_cap_usd": 34244062577.35873,
+    "volume_24h_usd": 7838294893.017673,
+    "change_24h_pct": -16.35
   },
   "tvl": {
     "ok": true,
-    "tvl_usd": 4233558289,
-    "change_1d_pct": -8.33,
-    "change_7d_pct": -8.52,
-    "change_30d_pct": -21.41,
+    "tvl_usd": 4089705204,
+    "change_1d_pct": -11.44,
+    "change_7d_pct": -11.63,
+    "change_30d_pct": -24.08,
     "peak_90d_usd": 6587662106,
     "series": [
       {
@@ -687,30 +687,30 @@
       },
       {
         "date": 1796256000,
-        "tvl": 4618009348
+        "tvl": 4618009349
       },
       {
         "date": 1796342400,
-        "tvl": 4233558289
+        "tvl": 4089705204
       }
     ]
   },
   "stablecoins": {
     "ok": true,
-    "usd_pegged": 12074866719.99,
-    "all_pegs_usd": 12169325351.8,
+    "usd_pegged": 11955247465.65,
+    "all_pegs_usd": 12051733782.22,
     "by_peg": {
-      "peggedUSD": 12074866719.99,
-      "peggedEUR": 91756200.15,
-      "peggedJPY": 38.41,
-      "peggedCHF": 1179037.85,
-      "peggedAUD": 182052.57,
-      "peggedGBP": 507082.67,
+      "peggedUSD": 11955247465.65,
+      "peggedEUR": 93790251.0,
+      "peggedJPY": 38.15,
+      "peggedCHF": 1177811.79,
+      "peggedAUD": 181875.54,
+      "peggedGBP": 497970.31,
       "peggedTRY": 158151.57,
-      "peggedCAD": 35352.33,
+      "peggedCAD": 35328.67,
       "peggedCOP": 4323.05,
       "peggedMXN": 499055.64,
-      "peggedREAL": 137336.87
+      "peggedREAL": 141510.16
     }
   },
   "dex": {
@@ -724,7 +724,7 @@
     "top_protocols": [
       {
         "name": "Orca DEX",
-        "volume_24h_usd": 457742160
+        "volume_24h_usd": 425056392
       },
       {
         "name": "BisonFi",
@@ -736,7 +736,7 @@
       },
       {
         "name": "Raydium AMM",
-        "volume_24h_usd": 204999813
+        "volume_24h_usd": 161144845
       },
       {
         "name": "PumpSwap",
@@ -752,48 +752,182 @@
     "change_1d_pct": 49.86
   },
   "upgrades": {
-    "ok": false,
-    "error": "GET https://api.github.com/repos/solana-foundation/solana-improvement-documents/pulls?state=open&sort=updated&direction=desc&per_page=8 failed: HTTP Error 403: rate limit exceeded"
+    "ok": true,
+    "simds": [
+      {
+        "number": 674,
+        "title": "SIMD-0674: Validator Location Registration",
+        "simd": 674,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/674",
+        "updated_at": "2026-12-03T15:32:12Z",
+        "draft": false
+      },
+      {
+        "number": 746,
+        "title": "VoteStateV5: clarifications on when deserialization must fail",
+        "simd": null,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/746",
+        "updated_at": "2026-12-03T02:30:54Z",
+        "draft": false
+      },
+      {
+        "number": 714,
+        "title": "SIMD-0714: SIMD",
+        "simd": 714,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/714",
+        "updated_at": "2026-12-02T15:49:17Z",
+        "draft": false
+      },
+      {
+        "number": 679,
+        "title": "Bump picomatch from 2.3.1 to 2.3.2",
+        "simd": null,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/679",
+        "updated_at": "2026-12-02T00:00:25Z",
+        "draft": false
+      },
+      {
+        "number": 680,
+        "title": "Bump js-yaml from 4.1.0 to 4.3.2",
+        "simd": null,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/680",
+        "updated_at": "2026-12-02T00:00:23Z",
+        "draft": false
+      },
+      {
+        "number": 681,
+        "title": "Bump uuid and @actions/core",
+        "simd": null,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/681",
+        "updated_at": "2026-12-02T00:00:21Z",
+        "draft": false
+      },
+      {
+        "number": 732,
+        "title": "Entry timestamp",
+        "simd": null,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/732",
+        "updated_at": "2026-12-01T20:40:53Z",
+        "draft": true
+      },
+      {
+        "number": 675,
+        "title": "SIMD-0675: Geo-Aware Leader Schedule",
+        "simd": 675,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/675",
+        "updated_at": "2026-12-01T12:20:08Z",
+        "draft": false
+      }
+    ],
+    "releases": [
+      {
+        "tag": "v4.5.0-rc.1",
+        "name": "Release v4.5.0-rc.1",
+        "published_at": "2026-11-27T18:56:05Z",
+        "prerelease": false,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1"
+      },
+      {
+        "tag": "v4.4.2",
+        "name": "Release v4.4.2",
+        "published_at": "2026-11-27T19:04:56Z",
+        "prerelease": false,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2"
+      },
+      {
+        "tag": "v4.5.0-rc.0",
+        "name": "Release v4.5.0-rc.0",
+        "published_at": "2026-11-25T19:04:00Z",
+        "prerelease": true,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0"
+      },
+      {
+        "tag": "v5.0.0-alpha.1",
+        "name": "Release v5.0.0-alpha.1",
+        "published_at": "2026-11-19T20:57:32Z",
+        "prerelease": true,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1"
+      },
+      {
+        "tag": "v4.5.0-beta.0",
+        "name": "Release v4.5.0-beta.0",
+        "published_at": "2026-11-06T08:17:22Z",
+        "prerelease": true,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0"
+      },
+      {
+        "tag": "v4.4.1",
+        "name": "Release v4.4.1",
+        "published_at": "2026-11-05T18:33:50Z",
+        "prerelease": false,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.1"
+      }
+    ]
   },
-  "collection_seconds": 11.14,
-  "sources_ok": 7,
+  "collection_seconds": 7.96,
+  "sources_ok": 8,
   "sources_total": 8,
   "anomalies": [
     {
       "severity": "critical",
+      "code": "zscore_price_usd",
+      "metric": "SOL price",
+      "value": 57.75,
+      "expected": "$103 +/- $9 (median of last 723)",
+      "message": "SOL price is $58, 4.8 robust standard deviations below its recent median of $103 (-43.9%).",
+      "z_score": -4.81
+    },
+    {
+      "severity": "critical",
       "code": "zscore_stablecoin_usd",
       "metric": "Stablecoin supply",
-      "value": 12074866719.99,
-      "expected": "$15,730,933,269 +/- $665,568,644 (median of last 729)",
-      "message": "Stablecoin supply is $12,074,866,720, 5.5 robust standard deviations below its recent median of $15,730,933,269 (-23.2%).",
-      "z_score": -5.49
+      "value": 11955247465.65,
+      "expected": "$15,722,482,589 +/- $671,702,506 (median of last 730)",
+      "message": "Stablecoin supply is $11,955,247,466, 5.6 robust standard deviations below its recent median of $15,722,482,589 (-24.0%).",
+      "z_score": -5.61
+    },
+    {
+      "severity": "warning",
+      "code": "tvl_move",
+      "metric": "TVL 1d change",
+      "value": -11.44,
+      "expected": "|change| < 10%",
+      "message": "DeFi TVL moved -11.44% \u2014 a large shift worth attributing to a specific protocol before trusting it."
+    },
+    {
+      "severity": "warning",
+      "code": "price_move",
+      "metric": "SOL 24h change",
+      "value": -16.35,
+      "expected": "|change| < 10%",
+      "message": "SOL moved -16.35% in 24h."
+    },
+    {
+      "severity": "warning",
+      "code": "zscore_true_tps_mean",
+      "metric": "True TPS (non-vote)",
+      "value": 3998.4,
+      "expected": "1.84e+03 tx/s +/- 527 tx/s (median of last 730)",
+      "message": "True TPS (non-vote) is 4e+03 tx/s, 4.1 robust standard deviations above its recent median of 1.84e+03 tx/s (+117.6%).",
+      "z_score": 4.1
     },
     {
       "severity": "warning",
       "code": "zscore_validators_delinquent",
       "metric": "Delinquent validators",
-      "value": 36,
-      "expected": "13 +/- 5.93 (median of last 729)",
-      "message": "Delinquent validators is 36, 3.9 robust standard deviations above its recent median of 13 (+176.9%).",
-      "z_score": 3.88
-    },
-    {
-      "severity": "warning",
-      "code": "zscore_price_usd",
-      "metric": "SOL price",
-      "value": 62.53,
-      "expected": "$103 +/- $9 (median of last 722)",
-      "message": "SOL price is $63, 4.3 robust standard deviations below its recent median of $103 (-39.3%).",
-      "z_score": -4.33
+      "value": 34,
+      "expected": "13 +/- 5.93 (median of last 730)",
+      "message": "Delinquent validators is 34, 3.5 robust standard deviations above its recent median of 13 (+161.5%).",
+      "z_score": 3.54
     },
     {
       "severity": "warning",
       "code": "zscore_tvl_usd",
       "metric": "DeFi TVL",
-      "value": 4233558289,
-      "expected": "$5,880,391,386 +/- $454,215,823 (median of last 728)",
-      "message": "DeFi TVL is $4,233,558,289, 3.6 robust standard deviations below its recent median of $5,880,391,386 (-28.0%).",
-      "z_score": -3.63
+      "value": 4089705204,
+      "expected": "$5,878,505,401 +/- $458,774,575 (median of last 729)",
+      "message": "DeFi TVL is $4,089,705,204, 3.9 robust standard deviations below its recent median of $5,878,505,401 (-30.4%).",
+      "z_score": -3.9
     }
   ]
 }
