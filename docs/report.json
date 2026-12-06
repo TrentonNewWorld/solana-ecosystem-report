@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T17:55:28Z",
+  "generated_at": "2026-12-06T01:16:09Z",
   "sources": {
     "solana_rpc": "https://api.mainnet-beta.solana.com",
     "coingecko": "https://api.coingecko.com/api/v3",
@@ -14,158 +14,158 @@
     "health": "ok",
     "epoch": {
       "epoch": 1106,
-      "absolute_slot": 477868871,
-      "block_height": 455878825,
-      "slot_index": 76871,
+      "absolute_slot": 477992617,
+      "block_height": 456002069,
+      "slot_index": 200617,
       "slots_in_epoch": 432000,
-      "progress_pct": 17.79,
-      "transaction_count": 569888579041,
-      "skipped_slots_lifetime": 21990046
+      "progress_pct": 46.44,
+      "transaction_count": 569940589449,
+      "skipped_slots_lifetime": 21990548
     },
     "performance": {
       "samples": 60,
       "window_minutes": 60.0,
-      "tps_current": 2051.8,
-      "tps_mean": 2652.2,
-      "tps_max": 4504.1,
-      "tps_min": 1635.2,
-      "true_tps_current": 2051.8,
-      "true_tps_mean": 2652.2,
-      "slot_time_mean_s": 0.214,
-      "slot_time_max_s": 0.218,
+      "tps_current": 1328.0,
+      "tps_mean": 1549.5,
+      "tps_max": 2326.4,
+      "tps_min": 1197.6,
+      "true_tps_current": 1328.0,
+      "true_tps_mean": 1549.5,
+      "slot_time_mean_s": 0.213,
+      "slot_time_max_s": 0.221,
       "tps_series": [
-        1939.0,
-        2686.9,
-        3379.0,
-        3030.1,
-        2487.6,
-        2989.5,
-        2831.1,
-        2833.1,
-        2121.0,
-        2567.8,
-        2152.0,
-        2096.3,
-        2303.9,
-        2316.3,
-        1917.8,
-        2333.9,
-        2382.6,
-        2349.4,
-        2175.5,
-        1635.2,
-        2225.8,
-        2292.4,
-        2351.8,
-        2349.1,
-        2709.4,
-        2457.2,
-        3289.0,
-        4411.2,
-        4504.1,
-        4143.6,
-        3782.4,
-        3053.4,
-        2789.1,
-        2924.8,
-        3316.2,
-        2994.4,
-        2620.8,
-        2816.0,
-        2790.4,
-        2890.0,
-        2653.4,
-        2109.2,
-        2187.2,
-        2911.6,
-        2727.0,
-        2240.1,
-        2211.2,
-        2000.8,
-        2795.0,
-        2625.7,
-        2983.0,
-        3007.8,
-        2836.6,
-        2759.5,
-        2282.8,
-        2043.4,
-        2391.7,
-        2426.3,
-        2647.5,
-        2051.8
+        1540.5,
+        1352.9,
+        1472.3,
+        1693.6,
+        1382.9,
+        1590.7,
+        1532.3,
+        1442.1,
+        1418.8,
+        1326.1,
+        1573.9,
+        1436.4,
+        1692.8,
+        1589.2,
+        1270.4,
+        1227.4,
+        1392.3,
+        1240.8,
+        1251.3,
+        1357.2,
+        1403.5,
+        1197.6,
+        1381.7,
+        1625.8,
+        1694.1,
+        1604.2,
+        1351.0,
+        1499.3,
+        1933.9,
+        1627.6,
+        1758.9,
+        1682.8,
+        1556.8,
+        1545.5,
+        2326.4,
+        1883.5,
+        1606.3,
+        1596.3,
+        1740.0,
+        1772.0,
+        1548.4,
+        1593.7,
+        1725.8,
+        1862.5,
+        1766.6,
+        1877.0,
+        1672.5,
+        1470.0,
+        1538.8,
+        1560.4,
+        1606.1,
+        1563.7,
+        1584.3,
+        1672.7,
+        1289.5,
+        1505.2,
+        1683.1,
+        1336.3,
+        1215.3,
+        1328.0
       ],
       "slot_time_series": [
         0.214,
-        0.213,
-        0.217,
         0.211,
-        0.215,
-        0.214,
-        0.212,
-        0.214,
-        0.211,
-        0.211,
-        0.214,
-        0.214,
-        0.216,
-        0.213,
-        0.217,
-        0.214,
-        0.217,
-        0.213,
-        0.214,
-        0.21,
-        0.217,
-        0.213,
-        0.211,
-        0.217,
-        0.217,
-        0.216,
-        0.216,
-        0.214,
-        0.211,
-        0.212,
-        0.21,
-        0.208,
-        0.212,
-        0.215,
-        0.214,
-        0.214,
-        0.211,
-        0.212,
-        0.216,
-        0.212,
-        0.214,
-        0.214,
-        0.214,
-        0.215,
-        0.216,
-        0.213,
-        0.214,
-        0.217,
-        0.211,
-        0.214,
-        0.211,
-        0.217,
-        0.212,
-        0.214,
-        0.216,
-        0.214,
-        0.214,
         0.218,
+        0.21,
+        0.211,
+        0.212,
+        0.21,
+        0.212,
+        0.215,
+        0.211,
+        0.212,
+        0.215,
+        0.214,
+        0.215,
+        0.213,
+        0.215,
+        0.213,
+        0.214,
         0.217,
-        0.216
+        0.21,
+        0.217,
+        0.21,
+        0.214,
+        0.216,
+        0.216,
+        0.221,
+        0.211,
+        0.212,
+        0.215,
+        0.212,
+        0.214,
+        0.215,
+        0.214,
+        0.215,
+        0.213,
+        0.211,
+        0.218,
+        0.213,
+        0.212,
+        0.21,
+        0.212,
+        0.214,
+        0.214,
+        0.214,
+        0.214,
+        0.214,
+        0.209,
+        0.214,
+        0.213,
+        0.211,
+        0.211,
+        0.216,
+        0.209,
+        0.209,
+        0.216,
+        0.214,
+        0.216,
+        0.215,
+        0.209,
+        0.217
       ]
     },
     "supply": {
-      "total_sol": 638771118.38,
-      "circulating_sol": 593057198.36,
-      "non_circulating_sol": 45713920.02,
+      "total_sol": 638770979.57,
+      "circulating_sol": 593057058.93,
+      "non_circulating_sol": 45713920.64,
       "circulating_pct": 92.84
     },
-    "version": "4.4.2",
-    "latest_blockhash_slot": 477868871
+    "version": "4.5.0-rc.1",
+    "latest_blockhash_slot": 477992617
   },
   "validators": {
     "ok": true,
@@ -190,7 +190,7 @@
         "stake_sol": 16348281.47,
         "stake_pct": 3.929,
         "commission": 0,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -198,7 +198,7 @@
         "stake_sol": 16113944.76,
         "stake_pct": 3.872,
         "commission": 7,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
@@ -206,7 +206,7 @@
         "stake_sol": 11313499.25,
         "stake_pct": 2.719,
         "commission": 0,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
@@ -214,7 +214,7 @@
         "stake_sol": 10150719.04,
         "stake_pct": 2.439,
         "commission": 0,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
@@ -222,7 +222,7 @@
         "stake_sol": 10001630.23,
         "stake_pct": 2.404,
         "commission": 10,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
@@ -230,7 +230,7 @@
         "stake_sol": 9016645.79,
         "stake_pct": 2.167,
         "commission": 7,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
@@ -238,7 +238,7 @@
         "stake_sol": 8863798.0,
         "stake_pct": 2.13,
         "commission": 5,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
@@ -246,7 +246,7 @@
         "stake_sol": 7924551.75,
         "stake_pct": 1.904,
         "commission": 7,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
@@ -254,7 +254,7 @@
         "stake_sol": 6929094.58,
         "stake_pct": 1.665,
         "commission": 0,
-        "last_vote": 477868902
+        "last_vote": 477992641
       },
       {
         "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
@@ -262,7 +262,7 @@
         "stake_sol": 6367829.91,
         "stake_pct": 1.53,
         "commission": 5,
-        "last_vote": 477868902
+        "last_vote": 477992641
       }
     ],
     "delinquent_validators": [
@@ -320,23 +320,19 @@
   },
   "market": {
     "ok": true,
-    "price_usd": 56.98,
-    "market_cap_usd": 33768749216.767025,
-    "volume_24h_usd": 10726664375.679777,
-    "change_24h_pct": -10.78
+    "price_usd": 57.49,
+    "market_cap_usd": 34117913798.223248,
+    "volume_24h_usd": 7002507036.219493,
+    "change_24h_pct": 2.02
   },
   "tvl": {
     "ok": true,
-    "tvl_usd": 3862651720,
-    "change_1d_pct": -13.1,
-    "change_7d_pct": -16.24,
-    "change_30d_pct": -30.2,
+    "tvl_usd": 3952285208,
+    "change_1d_pct": 0.0,
+    "change_7d_pct": -13.04,
+    "change_30d_pct": -24.87,
     "peak_90d_usd": 6587662106,
     "series": [
-      {
-        "date": 1788739200,
-        "tvl": 5960029120
-      },
       {
         "date": 1788825600,
         "tvl": 5879072389
@@ -691,40 +687,44 @@
       },
       {
         "date": 1796428800,
-        "tvl": 3862651720
+        "tvl": 3952285208
+      },
+      {
+        "date": 1796515200,
+        "tvl": 3952285208
       }
     ]
   },
   "stablecoins": {
     "ok": true,
-    "usd_pegged": 11935917342.49,
-    "all_pegs_usd": 12033442734.34,
+    "usd_pegged": 11856128130.6,
+    "all_pegs_usd": 11954356779.9,
     "by_peg": {
-      "peggedUSD": 11935917342.49,
-      "peggedEUR": 94847761.92,
-      "peggedJPY": 35.92,
-      "peggedCHF": 1150950.31,
-      "peggedAUD": 182005.47,
-      "peggedGBP": 495466.44,
+      "peggedUSD": 11856128130.6,
+      "peggedEUR": 95544241.24,
+      "peggedJPY": 40.95,
+      "peggedCHF": 1148640.89,
+      "peggedAUD": 181511.06,
+      "peggedGBP": 496063.8,
       "peggedTRY": 158263.94,
-      "peggedCAD": 35286.65,
-      "peggedCOP": 4327.26,
-      "peggedMXN": 500412.6,
-      "peggedREAL": 150880.64
+      "peggedCAD": 35265.38,
+      "peggedCOP": 4326.72,
+      "peggedMXN": 500397.25,
+      "peggedREAL": 159897.37
     }
   },
   "dex": {
     "ok": true,
-    "volume_24h_usd": 2369211062.9100003,
-    "volume_7d_usd": 10380744873.560005,
-    "volume_30d_usd": 44244203635.90996,
-    "change_1d_pct": -6.46,
-    "change_7d_pct": 129.86,
-    "protocol_count": 150,
+    "volume_24h_usd": 2353430415.91,
+    "volume_7d_usd": 10487406275.660004,
+    "volume_30d_usd": 42955031430.039955,
+    "change_1d_pct": -0.09,
+    "change_7d_pct": 191.77,
+    "protocol_count": 151,
     "top_protocols": [
       {
         "name": "Orca DEX",
-        "volume_24h_usd": 612784821
+        "volume_24h_usd": 443160630
       },
       {
         "name": "BisonFi",
@@ -736,7 +736,7 @@
       },
       {
         "name": "Raydium AMM",
-        "volume_24h_usd": 235972873
+        "volume_24h_usd": 207755302
       },
       {
         "name": "Scorch",
@@ -746,10 +746,10 @@
   },
   "fees": {
     "ok": true,
-    "fees_24h_usd": 8633561.279999996,
-    "fees_7d_usd": 52289456.36000003,
-    "fees_30d_usd": 242521622.1500004,
-    "change_1d_pct": -19.48
+    "fees_24h_usd": 8620159.870000001,
+    "fees_7d_usd": 48490915.05000003,
+    "fees_30d_usd": 234445825.5600004,
+    "change_1d_pct": 0.22
   },
   "upgrades": {
     "ok": true,
@@ -864,7 +864,7 @@
       }
     ]
   },
-  "collection_seconds": 11.49,
+  "collection_seconds": 7.08,
   "sources_ok": 8,
   "sources_total": 8,
   "anomalies": [
@@ -872,42 +872,26 @@
       "severity": "critical",
       "code": "zscore_price_usd",
       "metric": "SOL price",
-      "value": 56.98,
-      "expected": "$103 +/- $10 (median of last 727)",
-      "message": "SOL price is $57, 4.8 robust standard deviations below its recent median of $103 (-44.6%).",
-      "z_score": -4.79
+      "value": 57.49,
+      "expected": "$103 +/- $10 (median of last 728)",
+      "message": "SOL price is $57, 4.7 robust standard deviations below its recent median of $103 (-44.1%).",
+      "z_score": -4.71
     },
     {
       "severity": "critical",
       "code": "zscore_stablecoin_usd",
       "metric": "Stablecoin supply",
-      "value": 11935917342.49,
-      "expected": "$15,712,964,823 +/- $696,041,820 (median of last 734)",
-      "message": "Stablecoin supply is $11,935,917,342, 5.4 robust standard deviations below its recent median of $15,712,964,823 (-24.0%).",
-      "z_score": -5.43
-    },
-    {
-      "severity": "warning",
-      "code": "tvl_move",
-      "metric": "TVL 1d change",
-      "value": -13.1,
-      "expected": "|change| < 10%",
-      "message": "DeFi TVL moved -13.10% \u2014 a large shift worth attributing to a specific protocol before trusting it."
-    },
-    {
-      "severity": "warning",
-      "code": "price_move",
-      "metric": "SOL 24h change",
-      "value": -10.78,
-      "expected": "|change| < 10%",
-      "message": "SOL moved -10.78% in 24h."
+      "value": 11856128130.6,
+      "expected": "$15,712,724,669 +/- $696,910,579 (median of last 735)",
+      "message": "Stablecoin supply is $11,856,128,131, 5.5 robust standard deviations below its recent median of $15,712,724,669 (-24.5%).",
+      "z_score": -5.53
     },
     {
       "severity": "warning",
       "code": "zscore_validators_delinquent",
       "metric": "Delinquent validators",
       "value": 36,
-      "expected": "13 +/- 5.93 (median of last 734)",
+      "expected": "13 +/- 5.93 (median of last 735)",
       "message": "Delinquent validators is 36, 3.9 robust standard deviations above its recent median of 13 (+176.9%).",
       "z_score": 3.88
     },
@@ -915,10 +899,10 @@
       "severity": "warning",
       "code": "zscore_tvl_usd",
       "metric": "DeFi TVL",
-      "value": 3862651720,
-      "expected": "$5,877,689,782 +/- $466,243,256 (median of last 733)",
-      "message": "DeFi TVL is $3,862,651,720, 4.3 robust standard deviations below its recent median of $5,877,689,782 (-34.3%).",
-      "z_score": -4.32
+      "value": 3952285208,
+      "expected": "$5,877,449,996 +/- $466,867,936 (median of last 734)",
+      "message": "DeFi TVL is $3,952,285,208, 4.1 robust standard deviations below its recent median of $5,877,449,996 (-32.8%).",
+      "z_score": -4.12
     }
   ]
 }
