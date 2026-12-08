@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:37:03Z",
+  "generated_at": "2026-12-08T22:38:52Z",
   "sources": {
     "solana_rpc": "https://api.mainnet-beta.solana.com",
     "coingecko": "https://api.coingecko.com/api/v3",
@@ -13,159 +13,159 @@
     "endpoint": "https://api.mainnet-beta.solana.com",
     "health": "ok",
     "epoch": {
-      "epoch": 1108,
-      "absolute_slot": 479061652,
-      "block_height": 457070349,
-      "slot_index": 405652,
+      "epoch": 1109,
+      "absolute_slot": 479163318,
+      "block_height": 457171938,
+      "slot_index": 75318,
       "slots_in_epoch": 432000,
-      "progress_pct": 93.9,
-      "transaction_count": 570316954233,
-      "skipped_slots_lifetime": 21991303
+      "progress_pct": 17.43,
+      "transaction_count": 570360186592,
+      "skipped_slots_lifetime": 21991380
     },
     "performance": {
       "samples": 60,
       "window_minutes": 60.0,
-      "tps_current": 1502.5,
-      "tps_mean": 1927.3,
-      "tps_max": 2579.2,
-      "tps_min": 1412.4,
-      "true_tps_current": 1502.5,
-      "true_tps_mean": 1927.3,
-      "slot_time_mean_s": 0.214,
-      "slot_time_max_s": 0.22,
+      "tps_current": 1756.4,
+      "tps_mean": 1813.0,
+      "tps_max": 2754.3,
+      "tps_min": 1163.0,
+      "true_tps_current": 1756.4,
+      "true_tps_mean": 1813.0,
+      "slot_time_mean_s": 0.213,
+      "slot_time_max_s": 0.217,
       "tps_series": [
-        2024.5,
-        2043.7,
-        2048.7,
-        1675.2,
-        1888.6,
-        2057.3,
-        1883.8,
-        2451.6,
-        2273.2,
-        1817.7,
-        1824.4,
-        2028.9,
-        1586.8,
-        1707.7,
-        1412.4,
-        1698.6,
-        1578.5,
-        1669.3,
-        1542.2,
-        1798.6,
-        1983.2,
-        2211.4,
-        1647.8,
-        2167.0,
-        1992.8,
-        1891.8,
-        2092.0,
-        1917.7,
-        1721.3,
-        2110.8,
-        2033.0,
-        2253.6,
-        2167.6,
-        1883.4,
-        1698.4,
-        1987.1,
-        2579.2,
-        2327.2,
-        2222.1,
-        1936.0,
-        2113.6,
-        1787.6,
-        2125.8,
-        2067.7,
-        2357.3,
-        1866.8,
-        2041.3,
-        2128.8,
-        1661.0,
-        1674.6,
-        2036.7,
-        1878.6,
-        1929.4,
-        1701.8,
-        1781.8,
-        1753.0,
-        1512.0,
-        1784.4,
-        2099.7,
-        1502.5
+        1934.5,
+        1400.3,
+        1719.8,
+        1696.3,
+        1768.7,
+        1753.9,
+        1658.6,
+        1551.0,
+        1858.5,
+        1803.3,
+        1890.2,
+        2047.5,
+        2354.9,
+        2302.4,
+        2278.9,
+        2490.2,
+        2227.4,
+        1665.6,
+        2012.6,
+        1838.0,
+        1839.2,
+        1825.6,
+        1733.9,
+        1551.1,
+        1712.2,
+        1873.2,
+        1417.6,
+        1703.1,
+        1997.4,
+        2694.1,
+        2754.3,
+        2252.2,
+        1921.7,
+        2387.3,
+        1828.2,
+        1561.9,
+        2076.1,
+        1926.2,
+        2006.8,
+        1637.9,
+        1700.6,
+        1664.7,
+        1674.9,
+        1827.6,
+        1610.7,
+        1498.0,
+        1260.0,
+        1292.5,
+        1163.0,
+        1701.4,
+        1599.3,
+        1613.5,
+        1809.2,
+        1902.2,
+        1685.3,
+        1580.7,
+        1548.0,
+        1574.1,
+        1363.4,
+        1756.4
       ],
       "slot_time_series": [
+        0.212,
+        0.213,
+        0.214,
+        0.211,
+        0.214,
+        0.215,
+        0.211,
+        0.211,
+        0.211,
+        0.215,
+        0.214,
+        0.21,
+        0.214,
+        0.211,
+        0.211,
+        0.214,
+        0.214,
+        0.214,
+        0.211,
+        0.213,
+        0.211,
+        0.214,
+        0.208,
+        0.216,
+        0.213,
+        0.214,
+        0.215,
+        0.214,
+        0.214,
+        0.213,
+        0.21,
+        0.213,
+        0.215,
+        0.216,
+        0.214,
+        0.21,
+        0.212,
+        0.215,
+        0.217,
+        0.211,
         0.214,
         0.209,
-        0.211,
-        0.218,
-        0.214,
-        0.21,
-        0.215,
-        0.214,
-        0.214,
+        0.216,
         0.213,
-        0.214,
-        0.219,
-        0.217,
-        0.217,
+        0.213,
         0.212,
-        0.22,
         0.213,
-        0.213,
-        0.214,
+        0.217,
+        0.215,
         0.211,
-        0.214,
-        0.214,
-        0.206,
-        0.213,
-        0.21,
-        0.212,
-        0.215,
-        0.215,
+        0.211,
         0.214,
         0.216,
-        0.216,
-        0.211,
         0.214,
         0.217,
+        0.214,
         0.211,
         0.212,
         0.214,
-        0.214,
-        0.211,
-        0.211,
-        0.216,
-        0.211,
-        0.214,
-        0.213,
-        0.215,
-        0.214,
-        0.217,
-        0.215,
-        0.217,
-        0.217,
-        0.21,
-        0.217,
-        0.213,
-        0.22,
-        0.214,
-        0.216,
-        0.212,
-        0.209,
-        0.213,
-        0.212
+        0.214
       ]
     },
     "supply": {
-      "total_sol": 638891835.85,
-      "circulating_sol": 593811225.33,
-      "non_circulating_sol": 45080610.52,
+      "total_sol": 638952716.49,
+      "circulating_sol": 593866290.25,
+      "non_circulating_sol": 45086426.24,
       "circulating_pct": 92.94
     },
     "version": "4.5.0-rc.1",
-    "latest_blockhash_slot": 479061652
+    "latest_blockhash_slot": 479163318
   },
   "validators": {
     "ok": true,
@@ -173,96 +173,96 @@
     "delinquent_count": 38,
     "total_count": 674,
     "delinquent_pct": 5.64,
-    "active_stake_sol": 414360435.37,
-    "delinquent_stake_sol": 195803.59,
-    "delinquent_stake_pct": 0.047,
-    "total_stake_sol": 414556238.96,
+    "active_stake_sol": 412608777.63,
+    "delinquent_stake_sol": 186697.0,
+    "delinquent_stake_pct": 0.045,
+    "total_stake_sol": 412795474.63,
     "nakamoto_coefficient": 18,
-    "top1_stake_pct": 3.93,
-    "top10_stake_pct": 24.82,
-    "commission_mean": 13.55,
+    "top1_stake_pct": 3.94,
+    "top10_stake_pct": 25.07,
+    "commission_mean": 13.39,
     "commission_median": 5.0,
-    "zero_commission_count": 208,
+    "zero_commission_count": 209,
     "top_validators": [
       {
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
         "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16274243.41,
-        "stake_pct": 3.926,
+        "stake_sol": 16257790.43,
+        "stake_pct": 3.938,
         "commission": 0,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
         "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stake_sol": 16182802.06,
-        "stake_pct": 3.904,
+        "stake_sol": 16202295.93,
+        "stake_pct": 3.925,
         "commission": 7,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
         "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 11051685.43,
-        "stake_pct": 2.666,
+        "stake_sol": 11349122.58,
+        "stake_pct": 2.749,
         "commission": 0,
-        "last_vote": 479061679
-      },
-      {
-        "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
-        "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 10154922.51,
-        "stake_pct": 2.45,
-        "commission": 0,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
         "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 10081223.46,
-        "stake_pct": 2.432,
+        "stake_sol": 10218770.21,
+        "stake_pct": 2.476,
         "commission": 10,
-        "last_vote": 479061679
+        "last_vote": 479163347
+      },
+      {
+        "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
+        "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
+        "stake_sol": 10157192.36,
+        "stake_pct": 2.461,
+        "commission": 0,
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
         "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stake_sol": 9027322.79,
-        "stake_pct": 2.178,
+        "stake_sol": 9023233.39,
+        "stake_pct": 2.186,
         "commission": 7,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
         "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 8860042.93,
-        "stake_pct": 2.137,
+        "stake_sol": 8889432.5,
+        "stake_pct": 2.153,
         "commission": 5,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
         "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 7932067.84,
-        "stake_pct": 1.913,
+        "stake_sol": 7941889.65,
+        "stake_pct": 1.924,
         "commission": 7,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
         "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6931307.94,
-        "stake_pct": 1.672,
+        "stake_sol": 7033698.69,
+        "stake_pct": 1.704,
         "commission": 0,
-        "last_vote": 479061679
+        "last_vote": 479163347
       },
       {
         "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
         "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-        "stake_sol": 6409411.43,
-        "stake_pct": 1.546,
+        "stake_sol": 6421685.42,
+        "stake_pct": 1.556,
         "commission": 5,
-        "last_vote": 479061679
+        "last_vote": 479163347
       }
     ],
     "delinquent_validators": [
@@ -272,14 +272,14 @@
         "last_vote": 476394437
       },
       {
-        "vote_pubkey": "A11pGbZDE8fPNZgiqDjoST6v3QMdhzZ3r8W5YahCKtS5",
-        "stake_sol": 27646.08,
-        "last_vote": 479039127
+        "vote_pubkey": "1234LB7uvDC23rdCQoK8C3jNwnovUNyeKxz8wC3dghJ5",
+        "stake_sol": 24177.18,
+        "last_vote": 475213698
       },
       {
-        "vote_pubkey": "1234LB7uvDC23rdCQoK8C3jNwnovUNyeKxz8wC3dghJ5",
-        "stake_sol": 24206.41,
-        "last_vote": 475213698
+        "vote_pubkey": "A11pGbZDE8fPNZgiqDjoST6v3QMdhzZ3r8W5YahCKtS5",
+        "stake_sol": 18750.0,
+        "last_vote": 479039127
       },
       {
         "vote_pubkey": "sShosKd6uA5c1ZpVMxdsE6do13TLRWSMYsXbSMmNC77",
@@ -288,7 +288,7 @@
       },
       {
         "vote_pubkey": "DqbRPQXbN8GDKWZkKiHnRjiSKPqE3rQaNgTPxdLGPDMK",
-        "stake_sol": 3089.72,
+        "stake_sol": 3036.86,
         "last_vote": 473903999
       },
       {
@@ -320,397 +320,397 @@
   },
   "market": {
     "ok": true,
-    "price_usd": 59.01,
-    "market_cap_usd": 35027812738.92908,
-    "volume_24h_usd": 3018489898.5381823,
-    "change_24h_pct": -2.04
+    "price_usd": 59.9,
+    "market_cap_usd": 35572659098.901794,
+    "volume_24h_usd": 2898570057.808046,
+    "change_24h_pct": 1.1
   },
   "tvl": {
     "ok": true,
-    "tvl_usd": 4123175178,
-    "change_1d_pct": -1.39,
-    "change_7d_pct": -12.03,
-    "change_30d_pct": -21.24,
-    "peak_90d_usd": 6637788624,
+    "tvl_usd": 4156169736,
+    "change_1d_pct": -0.61,
+    "change_7d_pct": -11.33,
+    "change_30d_pct": -20.61,
+    "peak_90d_usd": 6637792845,
     "series": [
       {
         "date": 1788998400,
-        "tvl": 5861821606
+        "tvl": 5861824412
       },
       {
         "date": 1789084800,
-        "tvl": 5756363776
+        "tvl": 5756366522
       },
       {
         "date": 1789171200,
-        "tvl": 5903730564
+        "tvl": 5903733479
       },
       {
         "date": 1789257600,
-        "tvl": 5910645511
+        "tvl": 5910648411
       },
       {
         "date": 1789344000,
-        "tvl": 5840221785
+        "tvl": 5840224619
       },
       {
         "date": 1789430400,
-        "tvl": 5922653686
+        "tvl": 5922656609
       },
       {
         "date": 1789516800,
-        "tvl": 5729989915
+        "tvl": 5729992685
       },
       {
         "date": 1789603200,
-        "tvl": 5787105200
+        "tvl": 5787108776
       },
       {
         "date": 1789689600,
-        "tvl": 5901603509
+        "tvl": 5901607200
       },
       {
         "date": 1789776000,
-        "tvl": 6308074994
+        "tvl": 6308078737
       },
       {
         "date": 1789862400,
-        "tvl": 6178975455
+        "tvl": 6178979220
       },
       {
         "date": 1789948800,
-        "tvl": 6208077037
+        "tvl": 6208080806
       },
       {
         "date": 1790035200,
-        "tvl": 6460267585
+        "tvl": 6460271611
       },
       {
         "date": 1790121600,
-        "tvl": 6529618046
+        "tvl": 6529622060
       },
       {
         "date": 1790208000,
-        "tvl": 6395138873
+        "tvl": 6395142771
       },
       {
         "date": 1790294400,
-        "tvl": 6485810106
+        "tvl": 6485814152
       },
       {
         "date": 1790380800,
-        "tvl": 6635943960
+        "tvl": 6635948185
       },
       {
         "date": 1790467200,
-        "tvl": 6624108436
+        "tvl": 6624112639
       },
       {
         "date": 1790553600,
-        "tvl": 6637788624
+        "tvl": 6637792845
       },
       {
         "date": 1790640000,
-        "tvl": 6457882407
+        "tvl": 6457886523
       },
       {
         "date": 1790726400,
-        "tvl": 6521656810
+        "tvl": 6521660933
       },
       {
         "date": 1790812800,
-        "tvl": 6462569548
+        "tvl": 6462573636
       },
       {
         "date": 1790899200,
-        "tvl": 6510460294
+        "tvl": 6510464394
       },
       {
         "date": 1790985600,
-        "tvl": 6542729128
+        "tvl": 6542733235
       },
       {
         "date": 1791072000,
-        "tvl": 6530729153
+        "tvl": 6530733292
       },
       {
         "date": 1791158400,
-        "tvl": 6636327159
+        "tvl": 6636331366
       },
       {
         "date": 1791244800,
-        "tvl": 6619441083
+        "tvl": 6619445267
       },
       {
         "date": 1791331200,
-        "tvl": 6625673397
+        "tvl": 6625677581
       },
       {
         "date": 1791417600,
-        "tvl": 6452749707
+        "tvl": 6452753737
       },
       {
         "date": 1791504000,
-        "tvl": 6208570371
+        "tvl": 6208574185
       },
       {
         "date": 1791590400,
-        "tvl": 6201523538
+        "tvl": 6201527339
       },
       {
         "date": 1791676800,
-        "tvl": 6212297820
+        "tvl": 6212301656
       },
       {
         "date": 1791763200,
-        "tvl": 6259064734
+        "tvl": 6259068612
       },
       {
         "date": 1791849600,
-        "tvl": 6019218832
+        "tvl": 6019222519
       },
       {
         "date": 1791936000,
-        "tvl": 6053625899
+        "tvl": 6053629625
       },
       {
         "date": 1792022400,
-        "tvl": 5973619126
+        "tvl": 5973622773
       },
       {
         "date": 1792108800,
-        "tvl": 6018163373
+        "tvl": 6018167062
       },
       {
         "date": 1792195200,
-        "tvl": 5960909803
+        "tvl": 5960913456
       },
       {
         "date": 1792281600,
-        "tvl": 5932880102
+        "tvl": 5932883726
       },
       {
         "date": 1792368000,
-        "tvl": 5887897566
+        "tvl": 5887901213
       },
       {
         "date": 1792454400,
-        "tvl": 5882838332
+        "tvl": 5882842013
       },
       {
         "date": 1792540800,
-        "tvl": 6000984945
+        "tvl": 6000988676
       },
       {
         "date": 1792627200,
-        "tvl": 6014051016
+        "tvl": 6014054758
       },
       {
         "date": 1792713600,
-        "tvl": 5897663575
+        "tvl": 5897667203
       },
       {
         "date": 1792800000,
-        "tvl": 5811352129
+        "tvl": 5811355729
       },
       {
         "date": 1792886400,
-        "tvl": 5811628600
+        "tvl": 5811632193
       },
       {
         "date": 1792972800,
-        "tvl": 5740639921
+        "tvl": 5740643470
       },
       {
         "date": 1793059200,
-        "tvl": 5701466396
+        "tvl": 5701469930
       },
       {
         "date": 1793145600,
-        "tvl": 5745092875
+        "tvl": 5745096423
       },
       {
         "date": 1793232000,
-        "tvl": 5746495765
+        "tvl": 5746499351
       },
       {
         "date": 1793318400,
-        "tvl": 5394285325
+        "tvl": 5394288674
       },
       {
         "date": 1793404800,
-        "tvl": 5498700616
+        "tvl": 5498703990
       },
       {
         "date": 1793491200,
-        "tvl": 5457331400
+        "tvl": 5457334749
       },
       {
         "date": 1793577600,
-        "tvl": 5509886881
+        "tvl": 5509890198
       },
       {
         "date": 1793664000,
-        "tvl": 5451578854
+        "tvl": 5451582080
       },
       {
         "date": 1793750400,
-        "tvl": 5434586860
+        "tvl": 5434590125
       },
       {
         "date": 1793836800,
-        "tvl": 5582148327
+        "tvl": 5582151680
       },
       {
         "date": 1793923200,
-        "tvl": 5311571058
+        "tvl": 5311574194
       },
       {
         "date": 1794009600,
-        "tvl": 5278995073
+        "tvl": 5278998237
       },
       {
         "date": 1794096000,
-        "tvl": 5235010071
+        "tvl": 5235013225
       },
       {
         "date": 1794182400,
-        "tvl": 5147339476
+        "tvl": 5147342514
       },
       {
         "date": 1794268800,
-        "tvl": 5106194602
+        "tvl": 5106197651
       },
       {
         "date": 1794355200,
-        "tvl": 5082008370
+        "tvl": 5082011303
       },
       {
         "date": 1794441600,
-        "tvl": 5088169491
+        "tvl": 5088172506
       },
       {
         "date": 1794528000,
-        "tvl": 5049473022
+        "tvl": 5049475902
       },
       {
         "date": 1794614400,
-        "tvl": 4902473381
+        "tvl": 4902476141
       },
       {
         "date": 1794700800,
-        "tvl": 4672528810
+        "tvl": 4672531297
       },
       {
         "date": 1794787200,
-        "tvl": 4734210139
+        "tvl": 4734212715
       },
       {
         "date": 1794873600,
-        "tvl": 4757853094
+        "tvl": 4757855682
       },
       {
         "date": 1794960000,
-        "tvl": 4846938233
+        "tvl": 4846940888
       },
       {
         "date": 1795046400,
-        "tvl": 4761419722
+        "tvl": 4761422325
       },
       {
         "date": 1795132800,
-        "tvl": 4759707161
+        "tvl": 4759709747
       },
       {
         "date": 1795219200,
-        "tvl": 4598279638
+        "tvl": 4598282074
       },
       {
         "date": 1795305600,
-        "tvl": 4643357456
+        "tvl": 4643359942
       },
       {
         "date": 1795392000,
-        "tvl": 4665621209
+        "tvl": 4665623707
       },
       {
         "date": 1795478400,
-        "tvl": 4682845189
+        "tvl": 4682847737
       },
       {
         "date": 1795564800,
-        "tvl": 4568904667
+        "tvl": 4568907134
       },
       {
         "date": 1795651200,
-        "tvl": 4628397595
+        "tvl": 4628400158
       },
       {
         "date": 1795737600,
-        "tvl": 4674862697
+        "tvl": 4674865210
       },
       {
         "date": 1795824000,
-        "tvl": 4660799060
+        "tvl": 4660801594
       },
       {
         "date": 1795910400,
-        "tvl": 4594268700
+        "tvl": 4594271196
       },
       {
         "date": 1795996800,
-        "tvl": 4637371135
+        "tvl": 4637373660
       },
       {
         "date": 1796083200,
-        "tvl": 4687110847
+        "tvl": 4687113411
       },
       {
         "date": 1796169600,
-        "tvl": 4702317349
+        "tvl": 4702319911
       },
       {
         "date": 1796256000,
-        "tvl": 4665474290
+        "tvl": 4665476786
       },
       {
         "date": 1796342400,
-        "tvl": 4490234607
+        "tvl": 4490237043
       },
       {
         "date": 1796428800,
-        "tvl": 4002211372
+        "tvl": 4002213430
       },
       {
         "date": 1796515200,
-        "tvl": 4035415718
+        "tvl": 4035417737
       },
       {
         "date": 1796601600,
-        "tvl": 4181500178
+        "tvl": 4181502356
       },
       {
         "date": 1796688000,
-        "tvl": 4123175178
+        "tvl": 4156169736
       }
     ]
   },
   "stablecoins": {
     "ok": true,
-    "usd_pegged": 13156182909.64,
-    "all_pegs_usd": 13250933732.3,
+    "usd_pegged": 13036733699.44,
+    "all_pegs_usd": 13131851508.11,
     "by_peg": {
-      "peggedUSD": 13156182909.64,
-      "peggedEUR": 92108045.62,
-      "peggedJPY": 50.32,
-      "peggedCHF": 1141896.73,
-      "peggedAUD": 189370.31,
-      "peggedGBP": 482659.87,
+      "peggedUSD": 13036733699.44,
+      "peggedEUR": 92417856.18,
+      "peggedJPY": 50.05,
+      "peggedCHF": 1142066.26,
+      "peggedAUD": 193680.7,
+      "peggedGBP": 483200.92,
       "peggedTRY": 158018.3,
-      "peggedCAD": 14276.23,
+      "peggedCAD": 72543.0,
       "peggedCOP": 4288.15,
-      "peggedMXN": 497980.58,
-      "peggedREAL": 154235.85
+      "peggedMXN": 494748.7,
+      "peggedREAL": 151355.72
     }
   },
   "dex": {
@@ -724,7 +724,7 @@
     "top_protocols": [
       {
         "name": "Orca DEX",
-        "volume_24h_usd": 209651322
+        "volume_24h_usd": 185078083
       },
       {
         "name": "BisonFi",
@@ -740,7 +740,7 @@
       },
       {
         "name": "Raydium AMM",
-        "volume_24h_usd": 136321233
+        "volume_24h_usd": 139874327
       }
     ]
   },
@@ -759,7 +759,15 @@
         "title": "SIMD-0759: Typed Transaction Signers",
         "simd": 759,
         "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/759",
-        "updated_at": "2026-12-08T16:22:55Z",
+        "updated_at": "2026-12-08T19:09:15Z",
+        "draft": false
+      },
+      {
+        "number": 674,
+        "title": "SIMD-0674: Validator Location Registration",
+        "simd": 674,
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/674",
+        "updated_at": "2026-12-08T16:54:00Z",
         "draft": false
       },
       {
@@ -768,14 +776,6 @@
         "simd": null,
         "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/760",
         "updated_at": "2026-12-08T14:16:47Z",
-        "draft": false
-      },
-      {
-        "number": 674,
-        "title": "SIMD-0674: Validator Location Registration",
-        "simd": 674,
-        "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/674",
-        "updated_at": "2026-12-08T12:04:44Z",
         "draft": false
       },
       {
@@ -821,6 +821,13 @@
     ],
     "releases": [
       {
+        "tag": "v4.5.0",
+        "name": "Release v4.5.0",
+        "published_at": "2026-12-08T21:55:58Z",
+        "prerelease": true,
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0"
+      },
+      {
         "tag": "v5.0.0-alpha.2",
         "name": "Release v5.0.0-alpha.2",
         "published_at": "2026-12-08T14:53:34Z",
@@ -854,17 +861,10 @@
         "published_at": "2026-11-19T20:57:32Z",
         "prerelease": true,
         "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1"
-      },
-      {
-        "tag": "v4.5.0-beta.0",
-        "name": "Release v4.5.0-beta.0",
-        "published_at": "2026-11-06T08:17:22Z",
-        "prerelease": true,
-        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0"
       }
     ]
   },
-  "collection_seconds": 8.22,
+  "collection_seconds": 9.01,
   "sources_ok": 8,
   "sources_total": 8,
   "anomalies": [
@@ -873,7 +873,7 @@
       "code": "zscore_validators_delinquent",
       "metric": "Delinquent validators",
       "value": 38,
-      "expected": "13 +/- 5.93 (median of last 746)",
+      "expected": "13 +/- 5.93 (median of last 747)",
       "message": "Delinquent validators is 38, 4.2 robust standard deviations above its recent median of 13 (+192.3%).",
       "z_score": 4.22
     },
@@ -881,28 +881,28 @@
       "severity": "warning",
       "code": "zscore_price_usd",
       "metric": "SOL price",
-      "value": 59.01,
-      "expected": "$103 +/- $10 (median of last 739)",
-      "message": "SOL price is $59, 4.3 robust standard deviations below its recent median of $103 (-42.6%).",
-      "z_score": -4.33
+      "value": 59.9,
+      "expected": "$103 +/- $10 (median of last 740)",
+      "message": "SOL price is $60, 4.2 robust standard deviations below its recent median of $103 (-41.7%).",
+      "z_score": -4.25
     },
     {
       "severity": "warning",
       "code": "zscore_tvl_usd",
       "metric": "DeFi TVL",
-      "value": 4123175178,
-      "expected": "$5,873,220,239 +/- $491,122,491 (median of last 745)",
-      "message": "DeFi TVL is $4,123,175,178, 3.6 robust standard deviations below its recent median of $5,873,220,239 (-29.8%).",
-      "z_score": -3.56
+      "value": 4156169736,
+      "expected": "$5,872,638,978 +/- $494,303,795 (median of last 746)",
+      "message": "DeFi TVL is $4,156,169,736, 3.5 robust standard deviations below its recent median of $5,872,638,978 (-29.2%).",
+      "z_score": -3.47
     },
     {
       "severity": "warning",
       "code": "zscore_stablecoin_usd",
       "metric": "Stablecoin supply",
-      "value": 13156182909.64,
-      "expected": "$15,687,813,285 +/- $733,330,979 (median of last 746)",
-      "message": "Stablecoin supply is $13,156,182,910, 3.5 robust standard deviations below its recent median of $15,687,813,285 (-16.1%).",
-      "z_score": -3.45
+      "value": 13036733699.44,
+      "expected": "$15,684,658,067 +/- $737,496,130 (median of last 747)",
+      "message": "Stablecoin supply is $13,036,733,699, 3.6 robust standard deviations below its recent median of $15,684,658,067 (-16.9%).",
+      "z_score": -3.59
     }
   ]
 }
