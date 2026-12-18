@@ -1,31 +1,31 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-18T06:30:27Z from live public sources. No API keys, no third-party packages._
+_Generated 2026-12-18T10:04:26Z from live public sources. No API keys, no third-party packages._
 
 | | |
 |---|---|
-| Snapshot | `2026-12-18T06:30:27Z` |
+| Snapshot | `2026-12-18T10:04:26Z` |
 | Sources healthy | 8 of 8 |
-| Collection time | 14.89s |
-| Snapshots in history | 782 |
+| Collection time | 9.68s |
+| Snapshots in history | 783 |
 | Anomalies flagged | 4 (0 critical) |
 
 ## At a glance
 
-- The network is processing **1,570 non-vote TPS** (1,570 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.218s**.
-- **638 active validators** (45 delinquent, holding 0.012% of stake). It takes **18 validators** to control a third of stake — the liveness-halting threshold.
-- **SOL at $55.78** (+0.22% over 24h), market cap $33.23B.
-- **DeFi TVL $3.89B** (-3.49% 7d, -19.79% 30d), against $12.69B of stablecoins settled on Solana.
+- The network is processing **1,238 non-vote TPS** (1,238 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.218s**.
+- **639 active validators** (44 delinquent, holding 0.012% of stake). It takes **18 validators** to control a third of stake — the liveness-halting threshold.
+- **SOL at $54.93** (-2.44% over 24h), market cap $32.72B.
+- **DeFi TVL $3.88B** (-3.72% 7d, -19.98% 30d), against $12.77B of stablecoins settled on Solana.
 - **$1.08B of DEX volume in 24h** across 156 protocols, generating $6.22M in fees.
 
 ## Anomalies
 
 | Severity | Metric | Observed | Expected | What it means |
 |---|---|---|---|---|
-| 🟠 warning | Delinquent validators | 45 | 14 +/- 7.413 (median of last 781) | Delinquent validators is 45, 4.2 robust standard deviations above its recent median of 14 (+221.4%). |
-| 🟠 warning | SOL price | 55.78 | $102 +/- $11 (median of last 774) | SOL price is $56, 4.3 robust standard deviations below its recent median of $102 (-45.4%). |
-| 🟠 warning | DeFi TVL | 3887808227 | $5,855,536,354 +/- $548,475,273 (median of last 780) | DeFi TVL is $3,887,808,227, 3.6 robust standard deviations below its recent median of $5,855,536,354 (-33.6%). |
-| 🟠 warning | Stablecoin supply | 12686005603.44 | $15,653,207,692 +/- $785,149,241 (median of last 781) | Stablecoin supply is $12,686,005,603, 3.8 robust standard deviations below its recent median of $15,653,207,692 (-19.0%). |
+| 🟠 warning | Delinquent validators | 44 | 14 +/- 7.413 (median of last 782) | Delinquent validators is 44, 4.0 robust standard deviations above its recent median of 14 (+214.3%). |
+| 🟠 warning | SOL price | 54.93 | $102 +/- $11 (median of last 775) | SOL price is $55, 4.3 robust standard deviations below its recent median of $102 (-46.3%). |
+| 🟠 warning | DeFi TVL | 3878598704 | $5,855,288,258 +/- $551,377,100 (median of last 781) | DeFi TVL is $3,878,598,704, 3.6 robust standard deviations below its recent median of $5,855,288,258 (-33.8%). |
+| 🟠 warning | Stablecoin supply | 12767982525.29 | $15,653,103,749 +/- $787,857,119 (median of last 782) | Stablecoin supply is $12,767,982,525, 3.7 robust standard deviations below its recent median of $15,653,103,749 (-18.4%). |
 
 ## Network performance
 
@@ -33,27 +33,27 @@ _Generated 2026-12-18T06:30:27Z from live public sources. No API keys, no third-
 |---|---|
 | RPC health | ok |
 | Validator client version | 4.5.1 |
-| Current epoch | 1117 (83.65% complete) |
-| Slot | 361,359 of 432,000 in epoch |
-| Absolute slot | 482,905,359 |
-| Block height | 460,907,172 |
-| Lifetime transactions | 571,734,612,846 |
-| TPS (now / mean / peak) | 1,301 / 1,570 / 2,142 |
-| True TPS, non-vote (now / mean) | 1,301 / 1,570 |
-| Slot time (mean / worst) | 0.218s / 0.226s |
+| Current epoch | 1117 (97.29% complete) |
+| Slot | 420,278 of 432,000 in epoch |
+| Absolute slot | 482,964,278 |
+| Block height | 460,966,091 |
+| Lifetime transactions | 571,751,566,779 |
+| TPS (now / mean / peak) | 1,051 / 1,238 / 1,576 |
+| True TPS, non-vote (now / mean) | 1,051 / 1,238 |
+| Slot time (mean / worst) | 0.218s / 0.222s |
 
-Epoch 1117 has **70,641 slots remaining**, about **4h 16m** at the current slot time.
+Epoch 1117 has **11,722 slots remaining**, about **42m** at the current slot time.
 
 ## Validator set
 
 | Metric | Value |
 |---|---|
-| Active / delinquent | 638 / 45 (6.59% delinquent) |
+| Active / delinquent | 639 / 44 (6.44% delinquent) |
 | Total stake | 413,133,586 SOL |
-| Delinquent stake | 50,209 SOL (0.012%) |
+| Delinquent stake | 50,206 SOL (0.012%) |
 | Nakamoto coefficient | 18 |
 | Top 1 / top 10 stake share | 4.00% / 25.14% |
-| Commission (mean / median) | 13.56% / 5.0% |
+| Commission (mean / median) | 13.69% / 5% |
 | Zero-commission validators | 205 |
 
 ### Top validators by stake
@@ -90,25 +90,25 @@ Epoch 1117 has **70,641 slots remaining**, about **4h 16m** at the current slot 
 
 | Metric | Value | Change |
 |---|---|---|
-| SOL price | $55.78 | +0.22% 24h ↑ |
-| Market cap | $33.23B | |
-| Spot volume 24h | $2.36B | |
-| DeFi TVL | $3.89B | +0.95% 1d / -3.49% 7d / -19.79% 30d |
+| SOL price | $54.93 | -2.44% 24h ↓ |
+| Market cap | $32.72B | |
+| Spot volume 24h | $2.41B | |
+| DeFi TVL | $3.88B | +0.72% 1d / -3.72% 7d / -19.98% 30d |
 | TVL 90-day peak | $6.64B | |
-| Stablecoin supply (USD peg) | $12.69B | |
-| Stablecoin supply (all pegs) | $12.79B | |
-| DEX volume 24h | $1.08B | -4.88% 1d |
-| DEX volume 7d / 30d | $6.16B / $39.53B | |
-| Fees + app revenue 24h | $6.22M | +3.41% 1d |
-| Circulating supply | 595,652,212 SOL (93.15% of total) |
+| Stablecoin supply (USD peg) | $12.77B | |
+| Stablecoin supply (all pegs) | $12.87B | |
+| DEX volume 24h | $1.08B | -4.89% 1d |
+| DEX volume 7d / 30d | $6.17B / $39.57B | |
+| Fees + app revenue 24h | $6.22M | +3.40% 1d |
+| Circulating supply | 595,652,167 SOL (93.15% of total) |
 
 ### DEX volume by protocol (24h)
 
 | Protocol | Volume 24h | Share of chain |
 |---|---|---|
-| Orca DEX | $151.58M | 14.03% |
-| Raydium AMM | $132.32M | 12.25% |
+| Orca DEX | $149.22M | 13.81% |
 | BisonFi | $130.05M | 12.04% |
+| Raydium AMM | $119.45M | 11.06% |
 | PumpSwap | $111.13M | 10.29% |
 | Meteora DLMM | $110.31M | 10.21% |
 
@@ -142,14 +142,14 @@ Read from the source of record rather than a hand-kept list, so it stays correct
 
 ## Trend since first snapshot
 
-| Metric | 2026-08-28T06:17:33Z | 2026-12-18T06:30:27Z | Change |
+| Metric | 2026-08-28T06:17:33Z | 2026-12-18T10:04:26Z | Change |
 |---|---|---|---|
-| SOL price | $107 | $56 | -48.08% |
-| DeFi TVL | $5.94B | $3.89B | -34.60% |
-| Stablecoin supply | $15.97B | $12.69B | -20.58% |
+| SOL price | $107 | $55 | -48.87% |
+| DeFi TVL | $5.94B | $3.88B | -34.75% |
+| Stablecoin supply | $15.97B | $12.77B | -20.07% |
 | DEX volume 24h | $3.63B | $1.08B | -70.25% |
-| Mean TPS | 3,288 | 1,570 | -52.23% |
-| Active validators | 689 | 638 | -7.40% |
+| Mean TPS | 3,288 | 1,238 | -62.34% |
+| Active validators | 689 | 639 | -7.26% |
 | Nakamoto coefficient | 18 | 18 | +0.00% |
 
 ## Data sources
