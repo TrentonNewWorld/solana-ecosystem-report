@@ -1,31 +1,31 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-19T14:57:32Z from live public sources. No API keys, no third-party packages._
+_Generated 2026-12-19T16:03:39Z from live public sources. No API keys, no third-party packages._
 
 | | |
 |---|---|
-| Snapshot | `2026-12-19T14:57:32Z` |
+| Snapshot | `2026-12-19T16:03:39Z` |
 | Sources healthy | 8 of 8 |
-| Collection time | 7.38s |
-| Snapshots in history | 792 |
+| Collection time | 8.59s |
+| Snapshots in history | 793 |
 | Anomalies flagged | 4 (1 critical) |
 
 ## At a glance
 
-- The network is processing **1,223 non-vote TPS** (1,223 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.216s**.
+- The network is processing **1,564 non-vote TPS** (1,564 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.216s**.
 - **637 active validators** (48 delinquent, holding 0.099% of stake). It takes **18 validators** to control a third of stake — the liveness-halting threshold.
-- **SOL at $60.41** (+8.84% over 24h), market cap $35.99B.
-- **DeFi TVL $4.08B** (+2.15% 7d, -14.22% 30d), against $12.50B of stablecoins settled on Solana.
+- **SOL at $60.29** (+7.31% over 24h), market cap $35.92B.
+- **DeFi TVL $4.09B** (+2.19% 7d, -14.18% 30d), against $12.50B of stablecoins settled on Solana.
 - **$1.01B of DEX volume in 24h** across 159 protocols, generating $6.47M in fees.
 
 ## Anomalies
 
 | Severity | Metric | Observed | Expected | What it means |
 |---|---|---|---|---|
-| 🔴 critical | Delinquent validators | 48 | 14 +/- 7.413 (median of last 791) | Delinquent validators is 48, 4.6 robust standard deviations above its recent median of 14 (+242.9%). |
-| 🟠 warning | SOL price | 60.41 | $102 +/- $11 (median of last 784) | SOL price is $60, 3.7 robust standard deviations below its recent median of $102 (-40.8%). |
-| 🟠 warning | DeFi TVL | 4084394067 | $5,852,036,336 +/- $581,313,709 (median of last 790) | DeFi TVL is $4,084,394,067, 3.0 robust standard deviations below its recent median of $5,852,036,336 (-30.2%). |
-| 🟠 warning | Stablecoin supply | 12500361925.02 | $15,637,144,814 +/- $802,238,902 (median of last 791) | Stablecoin supply is $12,500,361,925, 3.9 robust standard deviations below its recent median of $15,637,144,814 (-20.1%). |
+| 🔴 critical | Delinquent validators | 48 | 14 +/- 7.413 (median of last 792) | Delinquent validators is 48, 4.6 robust standard deviations above its recent median of 14 (+242.9%). |
+| 🟠 warning | SOL price | 60.29 | $102 +/- $11 (median of last 785) | SOL price is $60, 3.7 robust standard deviations below its recent median of $102 (-40.9%). |
+| 🟠 warning | DeFi TVL | 4086056860 | $5,851,557,616 +/- $583,640,981 (median of last 791) | DeFi TVL is $4,086,056,860, 3.0 robust standard deviations below its recent median of $5,851,557,616 (-30.2%). |
+| 🟠 warning | Stablecoin supply | 12501116815.69 | $15,635,153,010 +/- $803,126,588 (median of last 792) | Stablecoin supply is $12,501,116,816, 3.9 robust standard deviations below its recent median of $15,635,153,010 (-20.0%). |
 
 ## Network performance
 
@@ -33,16 +33,16 @@ _Generated 2026-12-19T14:57:32Z from live public sources. No API keys, no third-
 |---|---|
 | RPC health | ok |
 | Validator client version | 4.5.1 |
-| Current epoch | 1119 (8.19% complete) |
-| Slot | 35,399 of 432,000 in epoch |
-| Absolute slot | 483,443,399 |
-| Block height | 461,445,083 |
-| Lifetime transactions | 571,919,113,790 |
-| TPS (now / mean / peak) | 1,392 / 1,223 / 1,590 |
-| True TPS, non-vote (now / mean) | 1,392 / 1,223 |
-| Slot time (mean / worst) | 0.216s / 0.223s |
+| Current epoch | 1119 (12.44% complete) |
+| Slot | 53,753 of 432,000 in epoch |
+| Absolute slot | 483,461,753 |
+| Block height | 461,463,437 |
+| Lifetime transactions | 571,925,211,779 |
+| TPS (now / mean / peak) | 1,410 / 1,564 / 2,140 |
+| True TPS, non-vote (now / mean) | 1,410 / 1,564 |
+| Slot time (mean / worst) | 0.216s / 0.221s |
 
-Epoch 1119 has **396,601 slots remaining**, about **23h 47m** at the current slot time.
+Epoch 1119 has **378,247 slots remaining**, about **22h 41m** at the current slot time.
 
 ## Validator set
 
@@ -90,17 +90,17 @@ Epoch 1119 has **396,601 slots remaining**, about **23h 47m** at the current slo
 
 | Metric | Value | Change |
 |---|---|---|
-| SOL price | $60.41 | +8.84% 24h ↑ |
-| Market cap | $35.99B | |
-| Spot volume 24h | $3.39B | |
-| DeFi TVL | $4.08B | +4.50% 1d / +2.15% 7d / -14.22% 30d |
+| SOL price | $60.29 | +7.31% 24h ↑ |
+| Market cap | $35.92B | |
+| Spot volume 24h | $3.24B | |
+| DeFi TVL | $4.09B | +4.54% 1d / +2.19% 7d / -14.18% 30d |
 | TVL 90-day peak | $6.64B | |
 | Stablecoin supply (USD peg) | $12.50B | |
 | Stablecoin supply (all pegs) | $12.61B | |
 | DEX volume 24h | $1.01B | -4.94% 1d |
 | DEX volume 7d / 30d | $6.67B / $39.42B | |
 | Fees + app revenue 24h | $6.47M | +4.79% 1d |
-| Circulating supply | 595,758,452 SOL (93.15% of total) |
+| Circulating supply | 595,758,435 SOL (93.15% of total) |
 
 ### DEX volume by protocol (24h)
 
@@ -108,7 +108,7 @@ Epoch 1119 has **396,601 slots remaining**, about **23h 47m** at the current slo
 |---|---|---|
 | Orca DEX | $186.40M | 18.37% |
 | BisonFi | $113.79M | 11.22% |
-| Raydium AMM | $111.01M | 10.94% |
+| Raydium AMM | $104.29M | 10.28% |
 | PumpSwap | $102.09M | 10.06% |
 | pump.fun | $88.66M | 8.74% |
 
@@ -142,13 +142,13 @@ Read from the source of record rather than a hand-kept list, so it stays correct
 
 ## Trend since first snapshot
 
-| Metric | 2026-08-28T06:17:33Z | 2026-12-19T14:57:32Z | Change |
+| Metric | 2026-08-28T06:17:33Z | 2026-12-19T16:03:39Z | Change |
 |---|---|---|---|
-| SOL price | $107 | $60 | -43.77% |
-| DeFi TVL | $5.94B | $4.08B | -31.29% |
-| Stablecoin supply | $15.97B | $12.50B | -21.75% |
+| SOL price | $107 | $60 | -43.88% |
+| DeFi TVL | $5.94B | $4.09B | -31.26% |
+| Stablecoin supply | $15.97B | $12.50B | -21.74% |
 | DEX volume 24h | $3.63B | $1.01B | -72.07% |
-| Mean TPS | 3,288 | 1,223 | -62.81% |
+| Mean TPS | 3,288 | 1,564 | -52.42% |
 | Active validators | 689 | 637 | -7.55% |
 | Nakamoto coefficient | 18 | 18 | +0.00% |
 
