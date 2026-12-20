@@ -1,31 +1,30 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-20T20:33:53Z from live public sources. No API keys, no third-party packages._
+_Generated 2026-12-20T22:53:02Z from live public sources. No API keys, no third-party packages._
 
 | | |
 |---|---|
-| Snapshot | `2026-12-20T20:33:53Z` |
-| Sources healthy | 8 of 8 |
-| Collection time | 13.33s |
-| Snapshots in history | 802 |
-| Anomalies flagged | 4 (0 critical) |
+| Snapshot | `2026-12-20T22:53:02Z` |
+| Sources healthy | 7 of 8 |
+| Collection time | 9.89s |
+| Snapshots in history | 803 |
+| Anomalies flagged | 3 (0 critical) |
 
 ## At a glance
 
-- The network is processing **1,774 non-vote TPS** (1,774 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.217s**.
+- The network is processing **1,557 non-vote TPS** (1,557 TPS including consensus votes) over the last 60.0 minutes, at a mean slot time of **0.216s**.
 - **641 active validators** (46 delinquent, holding 0.056% of stake). It takes **18 validators** to control a third of stake — the liveness-halting threshold.
-- **SOL at $60.31** (+0.76% over 24h), market cap $35.94B.
-- **DeFi TVL $4.06B** (+1.41% 7d, -14.68% 30d), against $12.34B of stablecoins settled on Solana.
+- **SOL at $58.65** (-2.56% over 24h), market cap $34.95B.
+- **DeFi TVL $4.06B** (+1.34% 7d, -14.74% 30d), against $12.37B of stablecoins settled on Solana.
 - **$855.19M of DEX volume in 24h** across 159 protocols, generating $5.14M in fees.
 
 ## Anomalies
 
 | Severity | Metric | Observed | Expected | What it means |
 |---|---|---|---|---|
-| 🟠 warning | Delinquent validators | 46 | 14 +/- 7.413 (median of last 801) | Delinquent validators is 46, 4.3 robust standard deviations above its recent median of 14 (+228.6%). |
-| 🟠 warning | SOL price | 60.31 | $102 +/- $11 (median of last 794) | SOL price is $60, 3.6 robust standard deviations below its recent median of $102 (-40.9%). |
-| 🟠 warning | DeFi TVL | 4060875805 | $5,848,600,440 +/- $593,797,919 (median of last 800) | DeFi TVL is $4,060,875,805, 3.0 robust standard deviations below its recent median of $5,848,600,440 (-30.6%). |
-| 🟠 warning | Stablecoin supply | 12337557762.97 | $15,616,722,969 +/- $827,814,592 (median of last 801) | Stablecoin supply is $12,337,557,763, 4.0 robust standard deviations below its recent median of $15,616,722,969 (-21.0%). |
+| 🟠 warning | Delinquent validators | 46 | 14 +/- 7.413 (median of last 802) | Delinquent validators is 46, 4.3 robust standard deviations above its recent median of 14 (+228.6%). |
+| 🟠 warning | SOL price | 58.65 | $102 +/- $12 (median of last 795) | SOL price is $59, 3.8 robust standard deviations below its recent median of $102 (-42.5%). |
+| 🟠 warning | Stablecoin supply | 12368205216.45 | $15,616,483,964 +/- $828,853,914 (median of last 802) | Stablecoin supply is $12,368,205,216, 3.9 robust standard deviations below its recent median of $15,616,483,964 (-20.8%). |
 
 ## Network performance
 
@@ -33,16 +32,16 @@ _Generated 2026-12-20T20:33:53Z from live public sources. No API keys, no third-
 |---|---|
 | RPC health | ok |
 | Validator client version | 4.5.1 |
-| Current epoch | 1120 (22.24% complete) |
-| Slot | 96,092 of 432,000 in epoch |
-| Absolute slot | 483,936,092 |
-| Block height | 461,937,669 |
-| Lifetime transactions | 572,072,353,508 |
-| TPS (now / mean / peak) | 1,758 / 1,774 / 3,091 |
-| True TPS, non-vote (now / mean) | 1,758 / 1,774 |
-| Slot time (mean / worst) | 0.217s / 0.223s |
+| Current epoch | 1120 (31.17% complete) |
+| Slot | 134,649 of 432,000 in epoch |
+| Absolute slot | 483,974,649 |
+| Block height | 461,976,222 |
+| Lifetime transactions | 572,086,348,687 |
+| TPS (now / mean / peak) | 1,597 / 1,557 / 2,839 |
+| True TPS, non-vote (now / mean) | 1,597 / 1,557 |
+| Slot time (mean / worst) | 0.216s / 0.222s |
 
-Epoch 1120 has **335,908 slots remaining**, about **20h 14m** at the current slot time.
+Epoch 1120 has **297,351 slots remaining**, about **17h 50m** at the current slot time.
 
 ## Validator set
 
@@ -90,65 +89,37 @@ Epoch 1120 has **335,908 slots remaining**, about **20h 14m** at the current slo
 
 | Metric | Value | Change |
 |---|---|---|
-| SOL price | $60.31 | +0.76% 24h ↑ |
-| Market cap | $35.94B | |
-| Spot volume 24h | $1.73B | |
-| DeFi TVL | $4.06B | +0.80% 1d / +1.41% 7d / -14.68% 30d |
+| SOL price | $58.65 | -2.56% 24h ↓ |
+| Market cap | $34.95B | |
+| Spot volume 24h | $1.78B | |
+| DeFi TVL | $4.06B | +0.74% 1d / +1.34% 7d / -14.74% 30d |
 | TVL 90-day peak | $6.64B | |
-| Stablecoin supply (USD peg) | $12.34B | |
-| Stablecoin supply (all pegs) | $12.44B | |
+| Stablecoin supply (USD peg) | $12.37B | |
+| Stablecoin supply (all pegs) | $12.47B | |
 | DEX volume 24h | $855.19M | -15.71% 1d |
 | DEX volume 7d / 30d | $6.83B / $38.37B | |
 | Fees + app revenue 24h | $5.14M | -20.51% 1d |
-| Circulating supply | 595,913,320 SOL (93.17% of total) |
+| Circulating supply | 595,913,282 SOL (93.17% of total) |
 
 ### DEX volume by protocol (24h)
 
 | Protocol | Volume 24h | Share of chain |
 |---|---|---|
+| Orca DEX | $126.23M | 14.76% |
 | BisonFi | $106.44M | 12.45% |
-| Raydium AMM | $104.57M | 12.23% |
+| Raydium AMM | $102.53M | 11.99% |
 | PumpSwap | $100.89M | 11.80% |
-| Orca DEX | $80.27M | 9.39% |
 | pump.fun | $74.97M | 8.77% |
-
-## Protocol roadmap
-
-Read from the source of record rather than a hand-kept list, so it stays correct without anyone maintaining it: open pull requests against the Solana Improvement Documents repo are what the protocol is being *asked* to change, and Agave releases are what validators are actually being asked to *run*.
-
-### Open SIMDs (most recently updated)
-
-| SIMD | Proposal | Updated |
-|---|---|---|
-| SIMD-784 | [SIMD-0784: Increase TxV1/TxV2 Size Limit to 12288 Bytes](https://github.com/solana-foundation/solana-improvement-documents/pull/784) | 2026-12-20 |
-| SIMD-782 | [SIMD-0782: Q-Day Cutover and Two-Stage Recovery Verify](https://github.com/solana-foundation/solana-improvement-documents/pull/782) | 2026-12-20 |
-| SIMD-781 | [SIMD-0781: PQ Witness Separation and Byte-Weighted Fees](https://github.com/solana-foundation/solana-improvement-documents/pull/781) | 2026-12-20 |
-| SIMD-772 | [SIMD 0772: Post Quantum Consensus Safety](https://github.com/solana-foundation/solana-improvement-documents/pull/772) | 2026-12-19 |
-| - | [Bump the npm_and_yarn group across 1 directory with 5 updates](https://github.com/solana-foundation/solana-improvement-documents/pull/779) | 2026-12-19 |
-| SIMD-759 | [Revert "SIMD-0759: Typed Transaction Signers (#759)"](https://github.com/solana-foundation/solana-improvement-documents/pull/778) | 2026-12-19 |
-| SIMD-674 | [SIMD-0674: Validator Location Registration](https://github.com/solana-foundation/solana-improvement-documents/pull/674) | 2026-12-18 |
-| SIMD-558 | [Correct the SIMD-0558 leader lookup reference in SIMD-0676](https://github.com/solana-foundation/solana-improvement-documents/pull/777) | 2026-12-18 |
-
-### Recent Agave validator releases
-
-| Tag | Release | Published |
-|---|---|---|
-| [`v4.5.1`](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) | Release v4.5.1 | 2026-12-16 |
-| [`v4.5.0`](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) | Release v4.5.0 | 2026-12-08 |
-| [`v5.0.0-alpha.2`](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) | Release v5.0.0-alpha.2 | 2026-12-08 |
-| [`v4.5.0-rc.1`](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) | Release v4.5.0-rc.1 | 2026-11-27 |
-| [`v4.4.2`](https://github.com/anza-xyz/agave/releases/tag/v4.4.2) | Release v4.4.2 | 2026-11-27 |
-| [`v4.5.0-rc.0`](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) | Release v4.5.0-rc.0 | 2026-11-25 |
 
 ## Trend since first snapshot
 
-| Metric | 2026-08-28T06:17:33Z | 2026-12-20T20:33:53Z | Change |
+| Metric | 2026-08-28T06:17:33Z | 2026-12-20T22:53:02Z | Change |
 |---|---|---|---|
-| SOL price | $107 | $60 | -43.87% |
-| DeFi TVL | $5.94B | $4.06B | -31.69% |
-| Stablecoin supply | $15.97B | $12.34B | -22.76% |
+| SOL price | $107 | $59 | -45.41% |
+| DeFi TVL | $5.94B | $4.06B | -31.73% |
+| Stablecoin supply | $15.97B | $12.37B | -22.57% |
 | DEX volume 24h | $3.63B | $855.19M | -76.45% |
-| Mean TPS | 3,288 | 1,774 | -46.05% |
+| Mean TPS | 3,288 | 1,557 | -52.63% |
 | Active validators | 689 | 641 | -6.97% |
 | Nakamoto coefficient | 18 | 18 | +0.00% |
 
